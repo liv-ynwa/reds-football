@@ -1,0 +1,9 @@
+{
+  "scores": {"unit":"%", "target":"At least one goal excluding own goals and shootouts", "link":"100 * sigmoid", "options":4},
+  "assist": {"unit":"%", "target":"At least one verified official assist", "link":"100 * sigmoid", "options":3},
+  "key_passes": {"unit":"events", "target":"Key pass count", "link":"softplus", "options":5},
+  "clearance_blocks": {"unit":"events", "target":"Clearances plus blocked shots", "link":"softplus", "options":8},
+  "tackles": {"unit":"events", "target":"Ground tackles", "link":"softplus", "options":8},
+  "keeper_shot_value": {"unit":"goals", "target":"Non-penalty xG on target faced minus goals from those shots", "link":"signed regression", "options":5},
+  "match_score": {"unit":"goals", "target":"Goals for each side", "link":"softplus per team before selection", "order":["Liverpool","opponent"]}
+}

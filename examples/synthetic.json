@@ -1,0 +1,748 @@
+{
+  "training": [
+    {
+      "kickoff": "2001-01-08T00:00:00+00:00",
+      "home": true,
+      "own": [
+        {
+          "played_at": "2001-01-01T00:00:00+00:00",
+          "available_at": "2001-01-02T00:00:00+00:00",
+          "stats": {
+            "home": 1,
+            "gf": 0,
+            "ga": 1,
+            "shots": 11,
+            "opp_shots": 9,
+            "sot": 4,
+            "opp_sot": 3,
+            "xg": 1.1,
+            "opp_xg": 1.0,
+            "setpiece": 3,
+            "opp_setpiece": 2
+          }
+        },
+        {
+          "played_at": "2001-01-05T00:00:00+00:00",
+          "available_at": "2001-01-06T00:00:00+00:00",
+          "stats": {
+            "home": 1,
+            "gf": 1,
+            "ga": 1,
+            "shots": 11,
+            "opp_shots": 9,
+            "sot": 4,
+            "opp_sot": 3,
+            "xg": 1.1,
+            "opp_xg": 1.0,
+            "setpiece": 3,
+            "opp_setpiece": 2
+          }
+        }
+      ],
+      "opponent": [
+        {
+          "played_at": "2001-01-01T00:00:00+00:00",
+          "available_at": "2001-01-02T00:00:00+00:00",
+          "stats": {
+            "home": 0,
+            "gf": 0,
+            "ga": 1,
+            "shots": 11,
+            "opp_shots": 9,
+            "sot": 4,
+            "opp_sot": 3,
+            "xg": 1.1,
+            "opp_xg": 1.0,
+            "setpiece": 3,
+            "opp_setpiece": 2
+          }
+        },
+        {
+          "played_at": "2001-01-05T00:00:00+00:00",
+          "available_at": "2001-01-06T00:00:00+00:00",
+          "stats": {
+            "home": 0,
+            "gf": 1,
+            "ga": 1,
+            "shots": 11,
+            "opp_shots": 9,
+            "sot": 4,
+            "opp_sot": 3,
+            "xg": 1.1,
+            "opp_xg": 1.0,
+            "setpiece": 3,
+            "opp_setpiece": 2
+          }
+        }
+      ],
+      "player": [
+        {
+          "played_at": "2001-01-01T00:00:00+00:00",
+          "available_at": "2001-01-02T00:00:00+00:00",
+          "stats": {
+            "goals": 0,
+            "assists": 0,
+            "started": 1,
+            "appeared": 1,
+            "minutes": 90,
+            "shots": 2,
+            "sot": 1,
+            "key_passes": 0,
+            "xg": 0.25,
+            "box_touches": 3,
+            "crosses": null,
+            "aerial_won": 1,
+            "aerial_total": 2
+          }
+        },
+        {
+          "played_at": "2001-01-05T00:00:00+00:00",
+          "available_at": "2001-01-06T00:00:00+00:00",
+          "stats": {
+            "goals": 0,
+            "assists": 0,
+            "started": 1,
+            "appeared": 1,
+            "minutes": 90,
+            "shots": 2,
+            "sot": 1,
+            "key_passes": 1,
+            "xg": 0.25,
+            "box_touches": 3,
+            "crosses": null,
+            "aerial_won": 1,
+            "aerial_total": 2
+          }
+        }
+      ],
+      "labels_available_at": "2001-01-09T00:00:00+00:00",
+      "labels": {
+        "scores": 1,
+        "assist": 0,
+        "key_passes": 1,
+        "clearance_blocks": 2,
+        "tackles": 1,
+        "keeper_shot_value": null,
+        "score": [
+          2,
+          1
+        ],
+        "own_aux": {
+          "shots": 11,
+          "sot": 4,
+          "xg": 1.2,
+          "passes": 400,
+          "assists": 1,
+          "yellow_cards": 1,
+          "red_cards": 0,
+          "interceptions": 8,
+          "tackles": 13,
+          "corners": 3,
+          "possession": 50,
+          "fouls": 9
+        },
+        "opp_aux": {
+          "shots": 12,
+          "sot": 4,
+          "xg": 1.2,
+          "passes": 400,
+          "assists": 0,
+          "yellow_cards": 1,
+          "red_cards": 0,
+          "interceptions": 8,
+          "tackles": 13,
+          "corners": 3,
+          "possession": 50,
+          "fouls": 9
+        }
+      }
+    },
+    {
+      "kickoff": "2001-01-15T00:00:00+00:00",
+      "home": false,
+      "own": [
+        {
+          "played_at": "2001-01-08T00:00:00+00:00",
+          "available_at": "2001-01-09T00:00:00+00:00",
+          "stats": {
+            "home": 1,
+            "gf": 1,
+            "ga": 1,
+            "shots": 11,
+            "opp_shots": 9,
+            "sot": 4,
+            "opp_sot": 3,
+            "xg": 1.1,
+            "opp_xg": 1.0,
+            "setpiece": 3,
+            "opp_setpiece": 2
+          }
+        },
+        {
+          "played_at": "2001-01-12T00:00:00+00:00",
+          "available_at": "2001-01-13T00:00:00+00:00",
+          "stats": {
+            "home": 1,
+            "gf": 2,
+            "ga": 1,
+            "shots": 11,
+            "opp_shots": 9,
+            "sot": 4,
+            "opp_sot": 3,
+            "xg": 1.1,
+            "opp_xg": 1.0,
+            "setpiece": 3,
+            "opp_setpiece": 2
+          }
+        }
+      ],
+      "opponent": [
+        {
+          "played_at": "2001-01-08T00:00:00+00:00",
+          "available_at": "2001-01-09T00:00:00+00:00",
+          "stats": {
+            "home": 0,
+            "gf": 1,
+            "ga": 1,
+            "shots": 11,
+            "opp_shots": 9,
+            "sot": 4,
+            "opp_sot": 3,
+            "xg": 1.1,
+            "opp_xg": 1.0,
+            "setpiece": 3,
+            "opp_setpiece": 2
+          }
+        },
+        {
+          "played_at": "2001-01-12T00:00:00+00:00",
+          "available_at": "2001-01-13T00:00:00+00:00",
+          "stats": {
+            "home": 0,
+            "gf": 2,
+            "ga": 1,
+            "shots": 11,
+            "opp_shots": 9,
+            "sot": 4,
+            "opp_sot": 3,
+            "xg": 1.1,
+            "opp_xg": 1.0,
+            "setpiece": 3,
+            "opp_setpiece": 2
+          }
+        }
+      ],
+      "player": [
+        {
+          "played_at": "2001-01-08T00:00:00+00:00",
+          "available_at": "2001-01-09T00:00:00+00:00",
+          "stats": {
+            "goals": 1,
+            "assists": 0,
+            "started": 1,
+            "appeared": 1,
+            "minutes": 90,
+            "shots": 2,
+            "sot": 1,
+            "key_passes": 1,
+            "xg": 0.25,
+            "box_touches": 3,
+            "crosses": null,
+            "aerial_won": 1,
+            "aerial_total": 2
+          }
+        },
+        {
+          "played_at": "2001-01-12T00:00:00+00:00",
+          "available_at": "2001-01-13T00:00:00+00:00",
+          "stats": {
+            "goals": 1,
+            "assists": 0,
+            "started": 1,
+            "appeared": 1,
+            "minutes": 90,
+            "shots": 2,
+            "sot": 1,
+            "key_passes": 2,
+            "xg": 0.25,
+            "box_touches": 3,
+            "crosses": null,
+            "aerial_won": 1,
+            "aerial_total": 2
+          }
+        }
+      ],
+      "labels_available_at": "2001-01-16T00:00:00+00:00",
+      "labels": {
+        "scores": 0,
+        "assist": 1,
+        "key_passes": 2,
+        "clearance_blocks": 2,
+        "tackles": 2,
+        "keeper_shot_value": null,
+        "score": [
+          1,
+          1
+        ],
+        "own_aux": {
+          "shots": 12,
+          "sot": 4,
+          "xg": 1.2,
+          "passes": 400,
+          "assists": 0,
+          "yellow_cards": 1,
+          "red_cards": 0,
+          "interceptions": 8,
+          "tackles": 13,
+          "corners": 3,
+          "possession": 50,
+          "fouls": 9
+        },
+        "opp_aux": {
+          "shots": 13,
+          "sot": 4,
+          "xg": 1.2,
+          "passes": 400,
+          "assists": 1,
+          "yellow_cards": 1,
+          "red_cards": 0,
+          "interceptions": 8,
+          "tackles": 13,
+          "corners": 3,
+          "possession": 50,
+          "fouls": 9
+        }
+      }
+    },
+    {
+      "kickoff": "2001-01-22T00:00:00+00:00",
+      "home": true,
+      "own": [
+        {
+          "played_at": "2001-01-15T00:00:00+00:00",
+          "available_at": "2001-01-16T00:00:00+00:00",
+          "stats": {
+            "home": 1,
+            "gf": 2,
+            "ga": 1,
+            "shots": 11,
+            "opp_shots": 9,
+            "sot": 4,
+            "opp_sot": 3,
+            "xg": 1.1,
+            "opp_xg": 1.0,
+            "setpiece": 3,
+            "opp_setpiece": 2
+          }
+        },
+        {
+          "played_at": "2001-01-19T00:00:00+00:00",
+          "available_at": "2001-01-20T00:00:00+00:00",
+          "stats": {
+            "home": 1,
+            "gf": 0,
+            "ga": 1,
+            "shots": 11,
+            "opp_shots": 9,
+            "sot": 4,
+            "opp_sot": 3,
+            "xg": 1.1,
+            "opp_xg": 1.0,
+            "setpiece": 3,
+            "opp_setpiece": 2
+          }
+        }
+      ],
+      "opponent": [
+        {
+          "played_at": "2001-01-15T00:00:00+00:00",
+          "available_at": "2001-01-16T00:00:00+00:00",
+          "stats": {
+            "home": 0,
+            "gf": 2,
+            "ga": 1,
+            "shots": 11,
+            "opp_shots": 9,
+            "sot": 4,
+            "opp_sot": 3,
+            "xg": 1.1,
+            "opp_xg": 1.0,
+            "setpiece": 3,
+            "opp_setpiece": 2
+          }
+        },
+        {
+          "played_at": "2001-01-19T00:00:00+00:00",
+          "available_at": "2001-01-20T00:00:00+00:00",
+          "stats": {
+            "home": 0,
+            "gf": 0,
+            "ga": 1,
+            "shots": 11,
+            "opp_shots": 9,
+            "sot": 4,
+            "opp_sot": 3,
+            "xg": 1.1,
+            "opp_xg": 1.0,
+            "setpiece": 3,
+            "opp_setpiece": 2
+          }
+        }
+      ],
+      "player": [
+        {
+          "played_at": "2001-01-15T00:00:00+00:00",
+          "available_at": "2001-01-16T00:00:00+00:00",
+          "stats": {
+            "goals": 0,
+            "assists": 0,
+            "started": 1,
+            "appeared": 1,
+            "minutes": 90,
+            "shots": 2,
+            "sot": 1,
+            "key_passes": 2,
+            "xg": 0.25,
+            "box_touches": 3,
+            "crosses": null,
+            "aerial_won": 1,
+            "aerial_total": 2
+          }
+        },
+        {
+          "played_at": "2001-01-19T00:00:00+00:00",
+          "available_at": "2001-01-20T00:00:00+00:00",
+          "stats": {
+            "goals": 0,
+            "assists": 0,
+            "started": 1,
+            "appeared": 1,
+            "minutes": 90,
+            "shots": 2,
+            "sot": 1,
+            "key_passes": 0,
+            "xg": 0.25,
+            "box_touches": 3,
+            "crosses": null,
+            "aerial_won": 1,
+            "aerial_total": 2
+          }
+        }
+      ],
+      "labels_available_at": "2001-01-23T00:00:00+00:00",
+      "labels": {
+        "scores": 1,
+        "assist": 0,
+        "key_passes": 3,
+        "clearance_blocks": 2,
+        "tackles": 0,
+        "keeper_shot_value": -0.4,
+        "score": [
+          2,
+          1
+        ],
+        "own_aux": {
+          "shots": 13,
+          "sot": 4,
+          "xg": 1.2,
+          "passes": 400,
+          "assists": 1,
+          "yellow_cards": 1,
+          "red_cards": 0,
+          "interceptions": 8,
+          "tackles": 13,
+          "corners": 3,
+          "possession": 50,
+          "fouls": 9
+        },
+        "opp_aux": {
+          "shots": 14,
+          "sot": 4,
+          "xg": 1.2,
+          "passes": 400,
+          "assists": 0,
+          "yellow_cards": 1,
+          "red_cards": 0,
+          "interceptions": 8,
+          "tackles": 13,
+          "corners": 3,
+          "possession": 50,
+          "fouls": 9
+        }
+      }
+    },
+    {
+      "kickoff": "2001-01-29T00:00:00+00:00",
+      "home": false,
+      "own": [
+        {
+          "played_at": "2001-01-22T00:00:00+00:00",
+          "available_at": "2001-01-23T00:00:00+00:00",
+          "stats": {
+            "home": 1,
+            "gf": 0,
+            "ga": 1,
+            "shots": 11,
+            "opp_shots": 9,
+            "sot": 4,
+            "opp_sot": 3,
+            "xg": 1.1,
+            "opp_xg": 1.0,
+            "setpiece": 3,
+            "opp_setpiece": 2
+          }
+        },
+        {
+          "played_at": "2001-01-26T00:00:00+00:00",
+          "available_at": "2001-01-27T00:00:00+00:00",
+          "stats": {
+            "home": 1,
+            "gf": 1,
+            "ga": 1,
+            "shots": 11,
+            "opp_shots": 9,
+            "sot": 4,
+            "opp_sot": 3,
+            "xg": 1.1,
+            "opp_xg": 1.0,
+            "setpiece": 3,
+            "opp_setpiece": 2
+          }
+        }
+      ],
+      "opponent": [
+        {
+          "played_at": "2001-01-22T00:00:00+00:00",
+          "available_at": "2001-01-23T00:00:00+00:00",
+          "stats": {
+            "home": 0,
+            "gf": 0,
+            "ga": 1,
+            "shots": 11,
+            "opp_shots": 9,
+            "sot": 4,
+            "opp_sot": 3,
+            "xg": 1.1,
+            "opp_xg": 1.0,
+            "setpiece": 3,
+            "opp_setpiece": 2
+          }
+        },
+        {
+          "played_at": "2001-01-26T00:00:00+00:00",
+          "available_at": "2001-01-27T00:00:00+00:00",
+          "stats": {
+            "home": 0,
+            "gf": 1,
+            "ga": 1,
+            "shots": 11,
+            "opp_shots": 9,
+            "sot": 4,
+            "opp_sot": 3,
+            "xg": 1.1,
+            "opp_xg": 1.0,
+            "setpiece": 3,
+            "opp_setpiece": 2
+          }
+        }
+      ],
+      "player": [
+        {
+          "played_at": "2001-01-22T00:00:00+00:00",
+          "available_at": "2001-01-23T00:00:00+00:00",
+          "stats": {
+            "goals": 1,
+            "assists": 0,
+            "started": 1,
+            "appeared": 1,
+            "minutes": 90,
+            "shots": 2,
+            "sot": 1,
+            "key_passes": 0,
+            "xg": 0.25,
+            "box_touches": 3,
+            "crosses": null,
+            "aerial_won": 1,
+            "aerial_total": 2
+          }
+        },
+        {
+          "played_at": "2001-01-26T00:00:00+00:00",
+          "available_at": "2001-01-27T00:00:00+00:00",
+          "stats": {
+            "goals": 1,
+            "assists": 0,
+            "started": 1,
+            "appeared": 1,
+            "minutes": 90,
+            "shots": 2,
+            "sot": 1,
+            "key_passes": 1,
+            "xg": 0.25,
+            "box_touches": 3,
+            "crosses": null,
+            "aerial_won": 1,
+            "aerial_total": 2
+          }
+        }
+      ],
+      "labels_available_at": "2001-01-30T00:00:00+00:00",
+      "labels": {
+        "scores": 0,
+        "assist": 0,
+        "key_passes": 4,
+        "clearance_blocks": 2,
+        "tackles": 1,
+        "keeper_shot_value": 0.2,
+        "score": [
+          1,
+          1
+        ],
+        "own_aux": {
+          "shots": 14,
+          "sot": 4,
+          "xg": 1.2,
+          "passes": 400,
+          "assists": 0,
+          "yellow_cards": 1,
+          "red_cards": 0,
+          "interceptions": 8,
+          "tackles": 13,
+          "corners": 3,
+          "possession": 50,
+          "fouls": 9
+        },
+        "opp_aux": {
+          "shots": 15,
+          "sot": 4,
+          "xg": 1.2,
+          "passes": 400,
+          "assists": 1,
+          "yellow_cards": 1,
+          "red_cards": 0,
+          "interceptions": 8,
+          "tackles": 13,
+          "corners": 3,
+          "possession": 50,
+          "fouls": 9
+        }
+      }
+    }
+  ],
+  "forecast": {
+    "kickoff": "2001-02-05T00:00:00+00:00",
+    "home": true,
+    "own": [
+      {
+        "played_at": "2001-01-29T00:00:00+00:00",
+        "available_at": "2001-01-30T00:00:00+00:00",
+        "stats": {
+          "home": 1,
+          "gf": 1,
+          "ga": 1,
+          "shots": 11,
+          "opp_shots": 9,
+          "sot": 4,
+          "opp_sot": 3,
+          "xg": 1.1,
+          "opp_xg": 1.0,
+          "setpiece": 3,
+          "opp_setpiece": 2
+        }
+      },
+      {
+        "played_at": "2001-02-02T00:00:00+00:00",
+        "available_at": "2001-02-03T00:00:00+00:00",
+        "stats": {
+          "home": 1,
+          "gf": 2,
+          "ga": 1,
+          "shots": 11,
+          "opp_shots": 9,
+          "sot": 4,
+          "opp_sot": 3,
+          "xg": 1.1,
+          "opp_xg": 1.0,
+          "setpiece": 3,
+          "opp_setpiece": 2
+        }
+      }
+    ],
+    "opponent": [
+      {
+        "played_at": "2001-01-29T00:00:00+00:00",
+        "available_at": "2001-01-30T00:00:00+00:00",
+        "stats": {
+          "home": 0,
+          "gf": 1,
+          "ga": 1,
+          "shots": 11,
+          "opp_shots": 9,
+          "sot": 4,
+          "opp_sot": 3,
+          "xg": 1.1,
+          "opp_xg": 1.0,
+          "setpiece": 3,
+          "opp_setpiece": 2
+        }
+      },
+      {
+        "played_at": "2001-02-02T00:00:00+00:00",
+        "available_at": "2001-02-03T00:00:00+00:00",
+        "stats": {
+          "home": 0,
+          "gf": 2,
+          "ga": 1,
+          "shots": 11,
+          "opp_shots": 9,
+          "sot": 4,
+          "opp_sot": 3,
+          "xg": 1.1,
+          "opp_xg": 1.0,
+          "setpiece": 3,
+          "opp_setpiece": 2
+        }
+      }
+    ],
+    "player": [
+      {
+        "played_at": "2001-01-29T00:00:00+00:00",
+        "available_at": "2001-01-30T00:00:00+00:00",
+        "stats": {
+          "goals": 0,
+          "assists": 0,
+          "started": 1,
+          "appeared": 1,
+          "minutes": 90,
+          "shots": 2,
+          "sot": 1,
+          "key_passes": 1,
+          "xg": 0.25,
+          "box_touches": 3,
+          "crosses": null,
+          "aerial_won": 1,
+          "aerial_total": 2
+        }
+      },
+      {
+        "played_at": "2001-02-02T00:00:00+00:00",
+        "available_at": "2001-02-03T00:00:00+00:00",
+        "stats": {
+          "goals": 0,
+          "assists": 0,
+          "started": 1,
+          "appeared": 1,
+          "minutes": 90,
+          "shots": 2,
+          "sot": 1,
+          "key_passes": 2,
+          "xg": 0.25,
+          "box_touches": 3,
+          "crosses": null,
+          "aerial_won": 1,
+          "aerial_total": 2
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "match_score": {
+    "order": [
+      "own",
+      "opponent"
+    ],
+    "estimates": [
+      1.3490146398544312,
+      1.0084013938903809
+    ],
+    "pick": [
+      1,
+      1
+    ]
+  },
+  "players": [
+    {
+      "name": "Example midfielder",
+      "scores": 25.329151688916035,
+      "assist": 16.05327881857109,
+      "key_passes": 1.2843222618103027,
+      "clearance_blocks": 0.44013625383377075,
+      "tackles": 1.4808382987976074,
+      "keeper_shot_value": null
+    },
+    {
+      "name": "Example keeper",
+      "scores": 1.41823435822067,
+      "assist": 0.5324161756000446,
+      "key_passes": 0.7875053286552429,
+      "clearance_blocks": null,
+      "tackles": null,
+      "keeper_shot_value": 0.7427946329116821
+    }
+  ]
+}

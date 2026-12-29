@@ -1,0 +1,119 @@
+{
+  "team_outlook": {
+    "state_1": {
+      "point": 48.0,
+      "mass_within_six": 0.4990489639851147
+    },
+    "state_3": {
+      "point": 44.0,
+      "mass_within_six": 0.6791993204985671
+    },
+    "style": [
+      {
+        "fewer cards": 0.19737170153917316,
+        "higher own attacking volume": 0.34666274819055026,
+        "higher opposing attacking volume": 0.36198561915987076,
+        "more cards": 0.09397993111040576
+      },
+      {
+        "fewer cards": 0.2886180962870478,
+        "higher own attacking volume": 0.4770305854429167,
+        "higher opposing attacking volume": 0.046041721826372284,
+        "more cards": 0.1883095964436632
+      },
+      {
+        "fewer cards": 0.3537431253334508,
+        "higher own attacking volume": 0.5076816748846341,
+        "higher opposing attacking volume": 0.013784401662843988,
+        "more cards": 0.12479079811907136
+      }
+    ],
+    "red": {
+      "whole": 0.04041093960404396,
+      "segments": [
+        0.001672205631621182,
+        0.005086707416921854,
+        0.0052584572695195675,
+        0.00823243334889412,
+        0.007230723276734352,
+        0.017163310199975967
+      ]
+    },
+    "yellow_count": {
+      "whole": 0.9462413787841797,
+      "segments": [
+        0.046992044895887375,
+        0.09847398847341537,
+        0.16943854093551636,
+        0.1593150496482849,
+        0.1946157068014145,
+        0.3368554711341858
+      ]
+    },
+    "yellow_zero": {
+      "whole": 0.3759234547615051,
+      "segments": [
+        0.9500137194991112,
+        0.8910538479685783,
+        0.8161974102258682,
+        0.8198214471340179,
+        0.8088022619485855,
+        0.6994329690933228
+      ]
+    }
+  },
+  "redadv": {
+    "match_score": {
+      "order": [
+        "own",
+        "opponent"
+      ],
+      "estimates": [
+        1.3490146398544312,
+        1.0084013938903809
+      ],
+      "pick": [
+        1,
+        1
+      ]
+    },
+    "players": [
+      {
+        "name": "Example midfielder",
+        "scores": 25.329151688916035,
+        "assist": 16.05327881857109,
+        "key_passes": 1.2843222618103027,
+        "clearance_blocks": 0.44013625383377075,
+        "tackles": 1.4808382987976074,
+        "keeper_shot_value": null
+      },
+      {
+        "name": "Example keeper",
+        "scores": 1.41823435822067,
+        "assist": 0.5324161756000446,
+        "key_passes": 0.7875053286552429,
+        "clearance_blocks": null,
+        "tackles": null,
+        "keeper_shot_value": 0.7427946329116821
+      }
+    ]
+  },
+  "question": {
+    "player": {
+      "probability": 0.4258915384600094,
+      "confidence": 0.5741084615399906,
+      "threshold_clipped": false,
+      "verdict": "uncertain"
+    },
+    "collective": {
+      "probability": 0.553262920099348,
+      "confidence": 0.553262920099348,
+      "threshold_clipped": false,
+      "verdict": "uncertain"
+    },
+    "minutes": {
+      "probability_exceed_last_season": 0.8664890901749057,
+      "verdict": "yes"
+    }
+  }
+}

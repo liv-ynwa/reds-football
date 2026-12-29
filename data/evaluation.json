@@ -1,0 +1,86 @@
+{
+  "source_sha256": "dc3dcb1543aed1f7300cc9c14d6f8f7cce3bb03e98b6ed24746ad29578914ba2",
+  "published_at": "2026-12-28T06:53:11.888Z",
+  "coverage": {
+    "style": 33,
+    "match_score": 30,
+    "scores": 2790,
+    "assist": 2133,
+    "key_passes": 2420,
+    "clearance_blocks": 3472,
+    "tackles": 3472,
+    "keeper_shot_value": 230,
+    "state_1": 301,
+    "state_3": 277,
+    "red": 12,
+    "yellow_zero": 12,
+    "yellow_count": 12
+  },
+  "played_in_feed": 26,
+  "primary": {
+    "n": 15,
+    "exact": 1,
+    "direction": 6,
+    "goals_mae": 0.86667
+  },
+  "fixed_draw_1_1": {
+    "n": 15,
+    "exact": 1,
+    "direction": 5,
+    "goals_mae": 0.93333
+  },
+  "state_1": {
+    "lock": {
+      "n": 11,
+      "mae": 9.02727,
+      "in_range": 5,
+      "constant_50_mae": 11.61818
+    },
+    "validation": {
+      "n": 266,
+      "mae": 8.94436,
+      "in_range": 112,
+      "constant_50_mae": 12.36541
+    },
+    "replay": {
+      "n": 20,
+      "mae": 8.365,
+      "in_range": 8,
+      "constant_50_mae": 9.685
+    }
+  },
+  "state_3": {
+    "lock": {
+      "n": 8,
+      "mae": 7.875,
+      "in_range": 2,
+      "constant_50_mae": 6.875
+    },
+    "validation": {
+      "n": 247,
+      "mae": 6.71377,
+      "in_range": 139,
+      "constant_50_mae": 10.39798
+    },
+    "replay": {
+      "n": 19,
+      "mae": 5.39474,
+      "in_range": 12,
+      "constant_50_mae": 5.37368
+    }
+  },
+  "style_by_lead": {
+    "1": {
+      "n": 10,
+      "correct": 5
+    },
+    "2": {
+      "n": 9,
+      "correct": 5
+    },
+    "3": {
+      "n": 8,
+      "correct": 5
+    }
+  }
+}

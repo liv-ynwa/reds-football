@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>redadv · A fictional fixture</title>
+<link rel="stylesheet" href="./styles/components.css">
+<style>body{font:16px/1.5 system-ui;margin:2rem auto;padding:0 1rem;max-width:42rem;color:#223;}mp-match{display:block}</style>
+<h1>Match card demo</h1>
+<p>Fictional teams and predictions. Scores follow home team, away team order.</p>
+<div id="card"></div>
+<script src="./components/redadv.js"></script>
+<script>
+const card = document.createElement('mp-match');
+card.data = {
+  home: 'Northbank', away: 'East Vale', homeCode: 'NOR', awayCode: 'EVA',
+  league: 'Demo League', leagueEn: 'Demo League', location: 'Northbank Park',
+  date: '14 Aug', time: '15:00', zone: 'UTC', posterDate: '14 AUG',
+  status: 'Example forecast',
+  picks: [{label: 'Primary', score: [1, 2], scorers: ['Player A', 'Player B']}, {label:'Alternative',score:[0,1],scorers:['Player C']}]
+};
+document.querySelector('#card').append(card);
+</script>
+</html>

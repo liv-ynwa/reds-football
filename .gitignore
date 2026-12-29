@@ -1,0 +1,13 @@
+__pycache__/
+.venv/
+*.pt
+*.pth
+*.pkl
+*.npy
+*.npz
+*.db
+*.sqlite*
+*.csv
+.env*
+private/
+.ruff_cache/

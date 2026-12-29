@@ -1,0 +1,965 @@
+{
+  "source": "https://liv-ynwa.github.io/redadv/data/component-units-en.json",
+  "source_sha256": "d41c98a2080a63c67849cdceabf629a572e7512d49007027d723bce6abcfd9ea",
+  "questions": [
+    {
+      "number": 1,
+      "title": "Does Wirtz contribute too little defensively, hold the ball too long, lack line-breaking passes, shoot poorly or get pushed off the ball too easily?",
+      "judgments": [
+        {
+          "label": "Little defensive involvement",
+          "verdict": "Unsupported",
+          "confidence": 0.8776373154237791
+        },
+        {
+          "label": "Holds the ball too long",
+          "verdict": "Inconclusive",
+          "confidence": 0.6150296737661729
+        },
+        {
+          "label": "Too few line-breaking passes",
+          "verdict": "Unable to assess",
+          "confidence": null
+        },
+        {
+          "label": "Too few forward passes",
+          "verdict": "Inconclusive",
+          "confidence": 0.6080287061376208
+        },
+        {
+          "label": "Poor shooting accuracy",
+          "verdict": "Supported",
+          "confidence": 0.7512544941530243
+        },
+        {
+          "label": "Poor finishing",
+          "verdict": "Inconclusive",
+          "confidence": 0.5044260678245185
+        },
+        {
+          "label": "Low shot quality",
+          "verdict": "Inconclusive",
+          "confidence": 0.541410120000908
+        },
+        {
+          "label": "Easily pushed off the ball",
+          "verdict": "Supported",
+          "confidence": 0.7586934075516332
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "title": "How does Szoboszlai compare with other midfielders in playmaking and tackling?",
+      "judgments": [
+        {
+          "label": "Chances created",
+          "verdict": "Above other midfielders",
+          "confidence": 0.9824273435195636
+        },
+        {
+          "label": "xA",
+          "verdict": "Above other midfielders",
+          "confidence": 0.8683772335564791
+        },
+        {
+          "label": "Passes into the final third",
+          "verdict": "Inconclusive",
+          "confidence": 0.5010489957534899
+        },
+        {
+          "label": "Tackles",
+          "verdict": "Below other midfielders",
+          "confidence": 0.8856738039642225
+        },
+        {
+          "label": "Interceptions",
+          "verdict": "Below other midfielders",
+          "confidence": 0.8184056613239253
+        },
+        {
+          "label": "Ball recoveries",
+          "verdict": "Above other midfielders",
+          "confidence": 0.7240215298865741
+        },
+        {
+          "label": "Duel win rate",
+          "verdict": "Below other midfielders",
+          "confidence": 0.8566395115458708
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Who offers more in attack and defence at left-back, Kerkez or Tsimikas?",
+      "judgments": [
+        {
+          "label": "Tackles and interceptions",
+          "verdict": "Higher for Tsimikas",
+          "confidence": 0.8363826079009755
+        },
+        {
+          "label": "Duel win rate",
+          "verdict": "Higher for Kerkez",
+          "confidence": 0.8708029178973937
+        },
+        {
+          "label": "Times dribbled past",
+          "verdict": "Inconclusive",
+          "confidence": 0.5945447939580717
+        },
+        {
+          "label": "Successful crosses",
+          "verdict": "Higher for Tsimikas",
+          "confidence": 0.99
+        },
+        {
+          "label": "Chances created",
+          "verdict": "Higher for Tsimikas",
+          "confidence": 0.9804832038109156
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "title": "How does Kerkez compare defensively with Alexander-Arnold at Liverpool?",
+      "judgments": [
+        {
+          "label": "Tackles and interceptions",
+          "verdict": "Inconclusive",
+          "confidence": 0.6559082824760221
+        },
+        {
+          "label": "Duel win rate",
+          "verdict": "At least as high as Alexander-Arnold",
+          "confidence": 0.9098480757540905
+        },
+        {
+          "label": "Times dribbled past",
+          "verdict": "No more often than Alexander-Arnold",
+          "confidence": 0.9516315629017508
+        },
+        {
+          "label": "Aerial duels",
+          "verdict": "At least as high as Alexander-Arnold",
+          "confidence": 0.8213363497069459
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "title": "As a number 10, who creates more chances and who loses possession more often, Wirtz or Szoboszlai?",
+      "judgments": [
+        {
+          "label": "Chances created",
+          "verdict": "Inconclusive",
+          "confidence": 0.6105447862862963
+        },
+        {
+          "label": "xA",
+          "verdict": "Inconclusive",
+          "confidence": 0.6191933229179816
+        },
+        {
+          "label": "Shots",
+          "verdict": "More for Szoboszlai",
+          "confidence": 0.7995101215142006
+        },
+        {
+          "label": "Possession losses",
+          "verdict": "More for Wirtz",
+          "confidence": 0.8360951921266079
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Which defensive midfielder plays most like Gravenberch?",
+      "judgments": [
+        {
+          "label": "Mac Allister · Ball recoveries",
+          "verdict": "Inconclusive",
+          "confidence": 0.6462223486458287
+        },
+        {
+          "label": "Mac Allister · Interceptions",
+          "verdict": "Lower than Gravenberch",
+          "confidence": 0.99
+        },
+        {
+          "label": "Mac Allister · Tackles",
+          "verdict": "Higher than Gravenberch",
+          "confidence": 0.8365817251082001
+        },
+        {
+          "label": "Mac Allister · Completed passes",
+          "verdict": "Inconclusive",
+          "confidence": 0.6203644600551819
+        },
+        {
+          "label": "Mac Allister · Passes into the final third",
+          "verdict": "Inconclusive",
+          "confidence": 0.6446550014726802
+        },
+        {
+          "label": "Endo · Ball recoveries",
+          "verdict": "Higher than Gravenberch",
+          "confidence": 0.7583738216222055
+        },
+        {
+          "label": "Endo · Interceptions",
+          "verdict": "Lower than Gravenberch",
+          "confidence": 0.9378811953175681
+        },
+        {
+          "label": "Endo · Tackles",
+          "verdict": "Higher than Gravenberch",
+          "confidence": 0.868712984684124
+        },
+        {
+          "label": "Endo · Completed passes",
+          "verdict": "Higher than Gravenberch",
+          "confidence": 0.8751299515635904
+        },
+        {
+          "label": "Endo · Passes into the final third",
+          "verdict": "Inconclusive",
+          "confidence": 0.5316849673586844
+        },
+        {
+          "label": "Jones · Ball recoveries",
+          "verdict": "Higher than Gravenberch",
+          "confidence": 0.715590141089845
+        },
+        {
+          "label": "Jones · Interceptions",
+          "verdict": "Lower than Gravenberch",
+          "confidence": 0.9878662400249519
+        },
+        {
+          "label": "Jones · Tackles",
+          "verdict": "Inconclusive",
+          "confidence": 0.5665575692193143
+        },
+        {
+          "label": "Jones · Completed passes",
+          "verdict": "Higher than Gravenberch",
+          "confidence": 0.91272999064026
+        },
+        {
+          "label": "Jones · Passes into the final third",
+          "verdict": "Higher than Gravenberch",
+          "confidence": 0.8221686175419
+        },
+        {
+          "label": "Szoboszlai · Ball recoveries",
+          "verdict": "Higher than Gravenberch",
+          "confidence": 0.7218961933981279
+        },
+        {
+          "label": "Szoboszlai · Interceptions",
+          "verdict": "Lower than Gravenberch",
+          "confidence": 0.9795027490660152
+        },
+        {
+          "label": "Szoboszlai · Tackles",
+          "verdict": "Inconclusive",
+          "confidence": 0.616699264899928
+        },
+        {
+          "label": "Szoboszlai · Completed passes",
+          "verdict": "Higher than Gravenberch",
+          "confidence": 0.8790594926738102
+        },
+        {
+          "label": "Szoboszlai · Passes into the final third",
+          "verdict": "Higher than Gravenberch",
+          "confidence": 0.7195731966077363
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "title": "How do Gomez, Szoboszlai and Frimpong compare with Bradley at right-back?",
+      "judgments": [
+        {
+          "label": "Gomez · Tackles and interceptions",
+          "verdict": "Inconclusive",
+          "confidence": 0.5896168893040394
+        },
+        {
+          "label": "Gomez · Duel win rate",
+          "verdict": "Meets the benchmark",
+          "confidence": 0.7510969548451168
+        },
+        {
+          "label": "Gomez · Successful crosses",
+          "verdict": "Meets the benchmark",
+          "confidence": 0.7666179172761322
+        },
+        {
+          "label": "Gomez · Chances created",
+          "verdict": "Inconclusive",
+          "confidence": 0.6686537174699412
+        },
+        {
+          "label": "Szoboszlai · Tackles and interceptions",
+          "verdict": "Below the benchmark",
+          "confidence": 0.7385297433556757
+        },
+        {
+          "label": "Szoboszlai · Duel win rate",
+          "verdict": "Inconclusive",
+          "confidence": 0.6837292705823961
+        },
+        {
+          "label": "Szoboszlai · Successful crosses",
+          "verdict": "Meets the benchmark",
+          "confidence": 0.9786840236766666
+        },
+        {
+          "label": "Szoboszlai · Chances created",
+          "verdict": "Meets the benchmark",
+          "confidence": 0.9135175848292002
+        },
+        {
+          "label": "Frimpong · Tackles and interceptions",
+          "verdict": "Below the benchmark",
+          "confidence": 0.815988459304472
+        },
+        {
+          "label": "Frimpong · Duel win rate",
+          "verdict": "Inconclusive",
+          "confidence": 0.6620741137556486
+        },
+        {
+          "label": "Frimpong · Successful crosses",
+          "verdict": "Meets the benchmark",
+          "confidence": 0.9527882509705629
+        },
+        {
+          "label": "Frimpong · Chances created",
+          "verdict": "Inconclusive",
+          "confidence": 0.6055042164353206
+        }
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Can Kerkez and Frimpong match Robertson and Alexander-Arnold for crossing and chance creation?",
+      "judgments": [
+        {
+          "label": "Kerkez vs Robertson · Successful crosses",
+          "verdict": "Below the benchmark",
+          "confidence": 0.9530191750884377
+        },
+        {
+          "label": "Kerkez vs Robertson · Chances created",
+          "verdict": "Below the benchmark",
+          "confidence": 0.9295255369210781
+        },
+        {
+          "label": "Kerkez vs Robertson · xA",
+          "verdict": "Below the benchmark",
+          "confidence": 0.8966725810921625
+        },
+        {
+          "label": "Frimpong vs Alexander-Arnold · Successful crosses",
+          "verdict": "Below the benchmark",
+          "confidence": 0.99
+        },
+        {
+          "label": "Frimpong vs Alexander-Arnold · Chances created",
+          "verdict": "Below the benchmark",
+          "confidence": 0.9677207325406247
+        },
+        {
+          "label": "Frimpong vs Alexander-Arnold · xA",
+          "verdict": "Below the benchmark",
+          "confidence": 0.9273128953395527
+        }
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Is Gakpo more effective on the left or at centre-forward?",
+      "judgments": [
+        {
+          "label": "xG",
+          "verdict": "Inconclusive",
+          "confidence": 0.6472095094590805
+        },
+        {
+          "label": "Shots",
+          "verdict": "Inconclusive",
+          "confidence": 0.655833599955246
+        },
+        {
+          "label": "Chances created",
+          "verdict": "Higher on the left",
+          "confidence": 0.9719439348648645
+        },
+        {
+          "label": "Goal involvements",
+          "verdict": "Inconclusive",
+          "confidence": 0.6549204257104383
+        }
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Who finishes chances best among Isak, Ekitike and Gakpo?",
+      "judgments": [
+        {
+          "label": "Isak · Goals / xG",
+          "verdict": "Below xG",
+          "confidence": 0.7347282331328027
+        },
+        {
+          "label": "Isak · Shot placement (xG on target / xG)",
+          "verdict": "Inconclusive",
+          "confidence": 0.6712695691962626
+        },
+        {
+          "label": "Isak · Conversion (goals / xG on target)",
+          "verdict": "Inconclusive",
+          "confidence": 0.6659751206254514
+        },
+        {
+          "label": "Ekitike · Goals / xG",
+          "verdict": "Inconclusive",
+          "confidence": 0.6264398393994393
+        },
+        {
+          "label": "Ekitike · Shot placement (xG on target / xG)",
+          "verdict": "Inconclusive",
+          "confidence": 0.664746136873259
+        },
+        {
+          "label": "Ekitike · Conversion (goals / xG on target)",
+          "verdict": "Inconclusive",
+          "confidence": 0.5052745419433656
+        },
+        {
+          "label": "Gakpo · Goals / xG",
+          "verdict": "Inconclusive",
+          "confidence": 0.597980440634539
+        },
+        {
+          "label": "Gakpo · Shot placement (xG on target / xG)",
+          "verdict": "Inconclusive",
+          "confidence": 0.5863262806226324
+        },
+        {
+          "label": "Gakpo · Conversion (goals / xG on target)",
+          "verdict": "Inconclusive",
+          "confidence": 0.5210651278703797
+        }
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Has Van Dijk's performance in duels declined over the past two seasons compared with 2018–2023?",
+      "judgments": [
+        {
+          "label": "Duel win rate",
+          "verdict": "Similar",
+          "confidence": 0.5843737341153328
+        },
+        {
+          "label": "Aerial duel win rate",
+          "verdict": "Similar",
+          "confidence": 0.5817620245335924
+        },
+        {
+          "label": "Times dribbled past",
+          "verdict": "Inconclusive",
+          "confidence": 0.5815861547528003
+        }
+      ]
+    },
+    {
+      "number": 12,
+      "title": "How do the first five matches compare with last season and Klopp's first season? What can five games tell us?",
+      "judgments": [
+        {
+          "label": "Points per match",
+          "verdict": "Inconclusive",
+          "confidence": 0.682679691363344
+        },
+        {
+          "label": "Goals per match",
+          "verdict": "Inconclusive",
+          "confidence": 0.5720177957780885
+        },
+        {
+          "label": "Goals conceded per match",
+          "verdict": "No worse than last season",
+          "confidence": 0.7952886883667936
+        },
+        {
+          "label": "xG per match",
+          "verdict": "Inconclusive",
+          "confidence": 0.5347804928226616
+        },
+        {
+          "label": "xGA per match",
+          "verdict": "No worse than last season",
+          "confidence": 0.7118933645966666
+        }
+      ]
+    },
+    {
+      "number": 13,
+      "title": "Has Liverpool's defence improved since last season? Is the left flank more vulnerable than it was under Robertson?",
+      "judgments": [
+        {
+          "label": "Clean sheet rate",
+          "verdict": "Inconclusive",
+          "confidence": 0.5786594761841823
+        },
+        {
+          "label": "xGA",
+          "verdict": "Better than last season",
+          "confidence": 0.7118933645966666
+        },
+        {
+          "label": "Shots on target faced",
+          "verdict": "Better than last season",
+          "confidence": 0.7518628255613414
+        },
+        {
+          "label": "Times dribbled past on the left",
+          "verdict": "No more often than in Robertson's time",
+          "confidence": 0.7691462924931562
+        },
+        {
+          "label": "Duels lost on the left",
+          "verdict": "More often than in Robertson's time",
+          "confidence": 0.8090490908438184
+        }
+      ]
+    },
+    {
+      "number": 14,
+      "title": "Did Liverpool run less at the start of this season than last season?",
+      "judgments": [
+        {
+          "label": "Distance covered",
+          "verdict": "Unable to assess",
+          "confidence": null
+        },
+        {
+          "label": "Sprints",
+          "verdict": "Unable to assess",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "number": 15,
+      "title": "Can Jacquet match Konaté and Gomez in duels and interceptions?",
+      "judgments": [
+        {
+          "label": "vs Konaté · Duel win rate",
+          "verdict": "At least as high",
+          "confidence": 0.8560769523741638
+        },
+        {
+          "label": "vs Konaté · Aerial duel win rate",
+          "verdict": "At least as high",
+          "confidence": 0.7674694334810341
+        },
+        {
+          "label": "vs Konaté · Interceptions",
+          "verdict": "At least as high",
+          "confidence": 0.7373601318155258
+        },
+        {
+          "label": "vs Gomez · Duel win rate",
+          "verdict": "At least as high",
+          "confidence": 0.9256631586700175
+        },
+        {
+          "label": "vs Gomez · Aerial duel win rate",
+          "verdict": "At least as high",
+          "confidence": 0.8865996098245624
+        },
+        {
+          "label": "vs Gomez · Interceptions",
+          "verdict": "Inconclusive",
+          "confidence": 0.5027048548932508
+        }
+      ]
+    },
+    {
+      "number": 16,
+      "title": "Will Ngumoha play more Premier League minutes this season than last season?",
+      "judgments": [
+        {
+          "label": "More minutes than last season",
+          "verdict": "Likely to exceed last season (71%)",
+          "confidence": 0.711
+        }
+      ]
+    },
+    {
+      "number": 17,
+      "title": "Has Wirtz improved in his second season at Liverpool?",
+      "judgments": [
+        {
+          "label": "Chances created",
+          "verdict": "No improvement",
+          "confidence": 0.7656928751830497
+        },
+        {
+          "label": "xA",
+          "verdict": "Inconclusive",
+          "confidence": 0.6596249658087219
+        },
+        {
+          "label": "Passes into the final third",
+          "verdict": "Improved",
+          "confidence": 0.708088997627597
+        },
+        {
+          "label": "Duel win rate",
+          "verdict": "Inconclusive",
+          "confidence": 0.6333905043547146
+        },
+        {
+          "label": "Times dispossessed",
+          "verdict": "Inconclusive",
+          "confidence": 0.5860000865177797
+        }
+      ]
+    },
+    {
+      "number": 18,
+      "title": "Does Isak owe his scoring record to luck or finishing skill?",
+      "judgments": [
+        {
+          "label": "Goals / xG",
+          "verdict": "Below xG",
+          "confidence": 0.7347282331328028
+        },
+        {
+          "label": "Shot placement (xG on target / xG)",
+          "verdict": "Inconclusive",
+          "confidence": 0.6712695691962626
+        },
+        {
+          "label": "Conversion (goals / xG on target)",
+          "verdict": "Inconclusive",
+          "confidence": 0.6659751206254514
+        }
+      ]
+    },
+    {
+      "number": 19,
+      "title": "Is Isak getting more chances this season?",
+      "judgments": [
+        {
+          "label": "Shots",
+          "verdict": "Inconclusive",
+          "confidence": 0.5848625185004526
+        },
+        {
+          "label": "xG",
+          "verdict": "Inconclusive",
+          "confidence": 0.6240369313501687
+        }
+      ]
+    },
+    {
+      "number": 20,
+      "title": "Are Liverpool's forwards and wingers doing more defensive work under Iraola this season?",
+      "judgments": [
+        {
+          "label": "Tackles",
+          "verdict": "Inconclusive",
+          "confidence": 0.692757061971137
+        },
+        {
+          "label": "Interceptions",
+          "verdict": "Inconclusive",
+          "confidence": 0.5791462551211644
+        },
+        {
+          "label": "Ball recoveries",
+          "verdict": "Inconclusive",
+          "confidence": 0.5849734740354767
+        }
+      ]
+    },
+    {
+      "number": 21,
+      "title": "How does Szoboszlai's shooting compare with other midfielders?",
+      "judgments": [
+        {
+          "label": "Shots",
+          "verdict": "Above other midfielders",
+          "confidence": 0.975410289560193
+        },
+        {
+          "label": "Shot quality (non-penalty xG on target / xG)",
+          "verdict": "Below other midfielders",
+          "confidence": 0.7217496005030112
+        }
+      ]
+    },
+    {
+      "number": 22,
+      "title": "Is Jacquet a well-rounded centre-back?",
+      "judgments": [
+        {
+          "label": "Duel win rate",
+          "verdict": "Meets the benchmark",
+          "confidence": 0.8271427258955755
+        },
+        {
+          "label": "Aerial duel win rate",
+          "verdict": "Meets the benchmark",
+          "confidence": 0.7214805565140946
+        },
+        {
+          "label": "Interceptions",
+          "verdict": "Meets the benchmark",
+          "confidence": 0.8151272959718338
+        },
+        {
+          "label": "Tackles",
+          "verdict": "Meets the benchmark",
+          "confidence": 0.8431141864627769
+        },
+        {
+          "label": "Times dribbled past",
+          "verdict": "Inconclusive",
+          "confidence": 0.5520698149293167
+        }
+      ]
+    },
+    {
+      "number": 23,
+      "title": "Does Jacquet defend like Van Dijk?",
+      "judgments": [
+        {
+          "label": "Duel win rate",
+          "verdict": "Inconclusive",
+          "confidence": 0.613430703450872
+        },
+        {
+          "label": "Aerial duel win rate",
+          "verdict": "Inconclusive",
+          "confidence": 0.6548039333382235
+        },
+        {
+          "label": "Tackles and interceptions",
+          "verdict": "Meets the benchmark",
+          "confidence": 0.8763256640350786
+        },
+        {
+          "label": "Times dribbled past",
+          "verdict": "More often than Van Dijk",
+          "confidence": 0.7842591819391942
+        }
+      ]
+    },
+    {
+      "number": 24,
+      "title": "Do Liverpool suffer more injuries and poorer results from March to May?",
+      "judgments": []
+    },
+    {
+      "number": 25,
+      "title": "Has every new Liverpool manager since 2012 gone unbeaten in the first five Premier League games?",
+      "judgments": []
+    },
+    {
+      "number": 26,
+      "title": "Does Salah contribute less defensively now?",
+      "judgments": [
+        {
+          "label": "Tackles and interceptions",
+          "verdict": "Below the benchmark",
+          "confidence": 0.7511361277054903
+        },
+        {
+          "label": "Ball recoveries",
+          "verdict": "Below the benchmark",
+          "confidence": 0.8332770330926504
+        },
+        {
+          "label": "Duel win rate",
+          "verdict": "Below the benchmark",
+          "confidence": 0.8209298062686279
+        },
+        {
+          "label": "vs prior seasons · Tackles and interceptions",
+          "verdict": "Inconclusive",
+          "confidence": 0.6475499593208025
+        },
+        {
+          "label": "vs prior seasons · Ball recoveries",
+          "verdict": "Inconclusive",
+          "confidence": 0.6094881073902657
+        },
+        {
+          "label": "vs prior seasons · Duel win rate",
+          "verdict": "Similar",
+          "confidence": 0.5410245942164928
+        }
+      ]
+    },
+    {
+      "number": 27,
+      "title": "Does a strong opening five games predict a good season?",
+      "judgments": []
+    },
+    {
+      "number": 28,
+      "title": "Does Araujo meet the defensive benchmark at right-back and centre-back?",
+      "judgments": [
+        {
+          "label": "Right-back · Duel win rate",
+          "verdict": "Meets the benchmark",
+          "confidence": 0.7870608248033105
+        },
+        {
+          "label": "Right-back · Aerial duel win rate",
+          "verdict": "Meets the benchmark",
+          "confidence": 0.8266759678223551
+        },
+        {
+          "label": "Right-back · Tackles and interceptions",
+          "verdict": "Below the benchmark",
+          "confidence": 0.7178460906297672
+        },
+        {
+          "label": "Centre-back · Duel win rate",
+          "verdict": "Inconclusive",
+          "confidence": 0.5411500138302401
+        },
+        {
+          "label": "Centre-back · Aerial duel win rate",
+          "verdict": "Inconclusive",
+          "confidence": 0.6389287208749633
+        },
+        {
+          "label": "Centre-back · Tackles and interceptions",
+          "verdict": "Inconclusive",
+          "confidence": 0.5884381416869793
+        }
+      ]
+    },
+    {
+      "number": 29,
+      "title": "How does Barcola compare with other wingers?",
+      "judgments": [
+        {
+          "label": "Chances created",
+          "verdict": "Inconclusive",
+          "confidence": 0.6730527514771305
+        },
+        {
+          "label": "Shots",
+          "verdict": "Inconclusive",
+          "confidence": 0.554360489515866
+        },
+        {
+          "label": "xG",
+          "verdict": "Inconclusive",
+          "confidence": 0.5210498708828795
+        }
+      ]
+    },
+    {
+      "number": 30,
+      "title": "Can Munoz match Liverpool's other right-backs in tackles, interceptions, duels and chance creation?",
+      "judgments": [
+        {
+          "label": "Tackles and interceptions",
+          "verdict": "No data",
+          "confidence": null
+        },
+        {
+          "label": "Duel win rate",
+          "verdict": "No data",
+          "confidence": null
+        },
+        {
+          "label": "Chances created",
+          "verdict": "No data",
+          "confidence": null
+        }
+      ]
+    },
+    {
+      "number": 31,
+      "title": "How does Frimpong compare with his Liverpool peers at right-back and on the right wing?",
+      "judgments": [
+        {
+          "label": "Right-back · Tackles and interceptions",
+          "verdict": "Inconclusive",
+          "confidence": 0.5594267037904492
+        },
+        {
+          "label": "Right-back · Duel win rate",
+          "verdict": "Meets the benchmark",
+          "confidence": 0.71798970440148
+        },
+        {
+          "label": "Right-back · Chances created",
+          "verdict": "Inconclusive",
+          "confidence": 0.5101180853862214
+        },
+        {
+          "label": "Right-back · Successful crosses",
+          "verdict": "Inconclusive",
+          "confidence": 0.5455855266148776
+        },
+        {
+          "label": "Right wing · Tackles and interceptions",
+          "verdict": "Inconclusive",
+          "confidence": 0.6419119297549792
+        },
+        {
+          "label": "Right wing · Duel win rate",
+          "verdict": "Meets the benchmark",
+          "confidence": 0.8615337432409957
+        },
+        {
+          "label": "Right wing · Chances created",
+          "verdict": "Below the benchmark",
+          "confidence": 0.7869997759659926
+        },
+        {
+          "label": "Right wing · Successful crosses",
+          "verdict": "Inconclusive",
+          "confidence": 0.5197158228217502
+        }
+      ]
+    },
+    {
+      "number": 32,
+      "title": "Does Barcola outperform non-penalty xG for Liverpool? How much comes from shot placement and conversion after shots reach the target?",
+      "judgments": [
+        {
+          "label": "Goals / xG",
+          "verdict": "Inconclusive",
+          "confidence": 0.5866126908411347
+        },
+        {
+          "label": "Shot placement (xG on target / xG)",
+          "verdict": "Inconclusive",
+          "confidence": 0.5299204642618398
+        },
+        {
+          "label": "Conversion (goals / xG on target)",
+          "verdict": "Inconclusive",
+          "confidence": 0.5498330126898165
+        }
+      ]
+    }
+  ]
+}

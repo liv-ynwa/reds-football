@@ -1,0 +1,707 @@
+{
+  "as_of": "2030-01-23T12:00:00Z",
+  "fixtures": [
+    {
+      "kickoff": "2030-01-25T15:00:00Z",
+      "home": true
+    },
+    {
+      "kickoff": "2030-02-01T15:00:00Z",
+      "home": false
+    },
+    {
+      "kickoff": "2030-02-08T15:00:00Z",
+      "home": true
+    }
+  ],
+  "histories": [
+    [
+      {
+        "date": "2030-01-03T15:00:00Z",
+        "available_at": "2030-01-04T12:00:00Z",
+        "stats": {
+          "gf": 1,
+          "ga": 0,
+          "home": 0,
+          "shots": 13,
+          "shots_against": 9,
+          "sot": 5,
+          "sot_against": 3,
+          "xg": 1.25,
+          "xga": 1.04,
+          "passes": 447,
+          "possession": 51,
+          "rest_days": 7,
+          "interceptions": 9,
+          "tackles": 11,
+          "duels_won": 32,
+          "fouls": 10,
+          "yellow": 0,
+          "red": 0
+        },
+        "segments": [
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 3
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 1,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          }
+        ]
+      },
+      {
+        "date": "2030-01-10T15:00:00Z",
+        "available_at": "2030-01-11T12:00:00Z",
+        "stats": {
+          "gf": 1,
+          "ga": 0,
+          "home": 1,
+          "shots": 13,
+          "shots_against": 9,
+          "sot": 5,
+          "sot_against": 3,
+          "xg": 1.25,
+          "xga": 1.04,
+          "passes": 447,
+          "possession": 51,
+          "rest_days": 7,
+          "interceptions": 9,
+          "tackles": 11,
+          "duels_won": 32,
+          "fouls": 10,
+          "yellow": 1,
+          "red": 0
+        },
+        "segments": [
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 3
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 1,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          }
+        ]
+      },
+      {
+        "date": "2030-01-17T15:00:00Z",
+        "available_at": "2030-01-18T12:00:00Z",
+        "stats": {
+          "gf": 1,
+          "ga": 0,
+          "home": 0,
+          "shots": 13,
+          "shots_against": 9,
+          "sot": 5,
+          "sot_against": 3,
+          "xg": 1.25,
+          "xga": 1.04,
+          "passes": 447,
+          "possession": 51,
+          "rest_days": 7,
+          "interceptions": 9,
+          "tackles": 11,
+          "duels_won": 32,
+          "fouls": 10,
+          "yellow": 2,
+          "red": 0
+        },
+        "segments": [
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 3
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 1,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "date": "2030-01-03T15:00:00Z",
+        "available_at": "2030-01-04T12:00:00Z",
+        "stats": {
+          "gf": 1,
+          "ga": 0,
+          "home": 0,
+          "shots": 14,
+          "shots_against": 9,
+          "sot": 5,
+          "sot_against": 3,
+          "xg": 1.25,
+          "xga": 1.04,
+          "passes": 447,
+          "possession": 51,
+          "rest_days": 7,
+          "interceptions": 9,
+          "tackles": 11,
+          "duels_won": 32,
+          "fouls": 10,
+          "yellow": 0,
+          "red": 0
+        },
+        "segments": [
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 4
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 1,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          }
+        ]
+      },
+      {
+        "date": "2030-01-10T15:00:00Z",
+        "available_at": "2030-01-11T12:00:00Z",
+        "stats": {
+          "gf": 1,
+          "ga": 0,
+          "home": 1,
+          "shots": 14,
+          "shots_against": 9,
+          "sot": 5,
+          "sot_against": 3,
+          "xg": 1.25,
+          "xga": 1.04,
+          "passes": 447,
+          "possession": 51,
+          "rest_days": 7,
+          "interceptions": 9,
+          "tackles": 11,
+          "duels_won": 32,
+          "fouls": 10,
+          "yellow": 1,
+          "red": 0
+        },
+        "segments": [
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 4
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 1,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          }
+        ]
+      },
+      {
+        "date": "2030-01-17T15:00:00Z",
+        "available_at": "2030-01-18T12:00:00Z",
+        "stats": {
+          "gf": 1,
+          "ga": 0,
+          "home": 0,
+          "shots": 14,
+          "shots_against": 9,
+          "sot": 5,
+          "sot_against": 3,
+          "xg": 1.25,
+          "xga": 1.04,
+          "passes": 447,
+          "possession": 51,
+          "rest_days": 7,
+          "interceptions": 9,
+          "tackles": 11,
+          "duels_won": 32,
+          "fouls": 10,
+          "yellow": 2,
+          "red": 0
+        },
+        "segments": [
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 4
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 1,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "date": "2030-01-03T15:00:00Z",
+        "available_at": "2030-01-04T12:00:00Z",
+        "stats": {
+          "gf": 1,
+          "ga": 0,
+          "home": 0,
+          "shots": 15,
+          "shots_against": 9,
+          "sot": 5,
+          "sot_against": 3,
+          "xg": 1.25,
+          "xga": 1.04,
+          "passes": 447,
+          "possession": 51,
+          "rest_days": 7,
+          "interceptions": 9,
+          "tackles": 11,
+          "duels_won": 32,
+          "fouls": 10,
+          "yellow": 0,
+          "red": 0
+        },
+        "segments": [
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 5
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 1,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          }
+        ]
+      },
+      {
+        "date": "2030-01-10T15:00:00Z",
+        "available_at": "2030-01-11T12:00:00Z",
+        "stats": {
+          "gf": 1,
+          "ga": 0,
+          "home": 1,
+          "shots": 15,
+          "shots_against": 9,
+          "sot": 5,
+          "sot_against": 3,
+          "xg": 1.25,
+          "xga": 1.04,
+          "passes": 447,
+          "possession": 51,
+          "rest_days": 7,
+          "interceptions": 9,
+          "tackles": 11,
+          "duels_won": 32,
+          "fouls": 10,
+          "yellow": 1,
+          "red": 0
+        },
+        "segments": [
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 5
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 1,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          }
+        ]
+      },
+      {
+        "date": "2030-01-17T15:00:00Z",
+        "available_at": "2030-01-18T12:00:00Z",
+        "stats": {
+          "gf": 1,
+          "ga": 0,
+          "home": 0,
+          "shots": 15,
+          "shots_against": 9,
+          "sot": 5,
+          "sot_against": 3,
+          "xg": 1.25,
+          "xga": 1.04,
+          "passes": 447,
+          "possession": 51,
+          "rest_days": 7,
+          "interceptions": 9,
+          "tackles": 11,
+          "duels_won": 32,
+          "fouls": 10,
+          "yellow": 2,
+          "red": 0
+        },
+        "segments": [
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 5
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 1,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          }
+        ]
+      }
+    ],
+    [
+      {
+        "date": "2030-01-03T15:00:00Z",
+        "available_at": "2030-01-04T12:00:00Z",
+        "stats": {
+          "gf": 1,
+          "ga": 0,
+          "home": 0,
+          "shots": 16,
+          "shots_against": 9,
+          "sot": 5,
+          "sot_against": 3,
+          "xg": 1.25,
+          "xga": 1.04,
+          "passes": 447,
+          "possession": 51,
+          "rest_days": 7,
+          "interceptions": 9,
+          "tackles": 11,
+          "duels_won": 32,
+          "fouls": 10,
+          "yellow": 0,
+          "red": 0
+        },
+        "segments": [
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 6
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 1,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          }
+        ]
+      },
+      {
+        "date": "2030-01-10T15:00:00Z",
+        "available_at": "2030-01-11T12:00:00Z",
+        "stats": {
+          "gf": 1,
+          "ga": 0,
+          "home": 1,
+          "shots": 16,
+          "shots_against": 9,
+          "sot": 5,
+          "sot_against": 3,
+          "xg": 1.25,
+          "xga": 1.04,
+          "passes": 447,
+          "possession": 51,
+          "rest_days": 7,
+          "interceptions": 9,
+          "tackles": 11,
+          "duels_won": 32,
+          "fouls": 10,
+          "yellow": 1,
+          "red": 0
+        },
+        "segments": [
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 6
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 1,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          }
+        ]
+      },
+      {
+        "date": "2030-01-17T15:00:00Z",
+        "available_at": "2030-01-18T12:00:00Z",
+        "stats": {
+          "gf": 1,
+          "ga": 0,
+          "home": 0,
+          "shots": 16,
+          "shots_against": 9,
+          "sot": 5,
+          "sot_against": 3,
+          "xg": 1.25,
+          "xga": 1.04,
+          "passes": 447,
+          "possession": 51,
+          "rest_days": 7,
+          "interceptions": 9,
+          "tackles": 11,
+          "duels_won": 32,
+          "fouls": 10,
+          "yellow": 2,
+          "red": 0
+        },
+        "segments": [
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 6
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 1,
+            "ga": 0,
+            "shots": 2
+          },
+          {
+            "gf": 0,
+            "ga": 0,
+            "shots": 2
+          }
+        ]
+      }
+    ]
+  ],
+  "context": {
+    "own_season_matches": 17,
+    "own_prior_matches": 110
+  },
+  "extra": {
+    "own_pl_matches_last14d": 2,
+    "opponent_pl_matches_last14d": 2
+  }
+}

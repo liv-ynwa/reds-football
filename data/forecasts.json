@@ -1,0 +1,3684 @@
+{
+  "published_at": "2026-12-26T05:41:48.848Z",
+  "source_blob": "187fb185b1cf30b46a12cc475153d852d110d9cf",
+  "source": "https://liv-ynwa.github.io/redadv/data/matchday.json",
+  "fixture": {
+    "date": "2026-12-26",
+    "opponent": "Hull City",
+    "home": false,
+    "competition": "Premier League",
+    "score": [
+      [
+        2,
+        1
+      ]
+    ]
+  },
+  "players": {
+    "scores": {
+      "unit": "%",
+      "routes": [
+        {
+          "option": 1,
+          "values": [
+            {
+              "name": "Alexander Isak",
+              "prediction": 20.61
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 19.69
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 10.36
+            },
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 5.91
+            },
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 5.77
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 5.53
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 5.39
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 4.88
+            },
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 4.87
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 1.64
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 1.47
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 1.45
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 1.41
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 1.33
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 1.31
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 1.07
+            },
+            {
+              "name": "Alisson Becker",
+              "prediction": 0.85
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 0.77
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.68
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 0.63
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 0.46
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.27
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 0.26
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 0.23
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 0.23
+            },
+            {
+              "name": "Giorgi Mamardashvili",
+              "prediction": 0.2
+            },
+            {
+              "name": "Freddie Woodman",
+              "prediction": 0.19
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 0.18
+            },
+            {
+              "name": "Vitezslav Jaros",
+              "prediction": 0.17
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            },
+            {
+              "name": "Harvey Davies",
+              "prediction": null
+            }
+          ]
+        },
+        {
+          "option": 2,
+          "values": [
+            {
+              "name": "Alexander Isak",
+              "prediction": 8.76
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 5.05
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 5.05
+            },
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 3.82
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 3.7
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 3.6
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 3.42
+            },
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 3.28
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 3.15
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 3.02
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 2.96
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 2.92
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 2.88
+            },
+            {
+              "name": "Alisson Becker",
+              "prediction": 2.62
+            },
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 2.51
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 2.42
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 2.41
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 2.41
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 2.26
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 2.23
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 2.22
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 2.22
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 2.22
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 2.22
+            },
+            {
+              "name": "Freddie Woodman",
+              "prediction": 2.22
+            },
+            {
+              "name": "Giorgi Mamardashvili",
+              "prediction": 2.22
+            },
+            {
+              "name": "Vitezslav Jaros",
+              "prediction": 2.22
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 2.22
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 2.22
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            },
+            {
+              "name": "Harvey Davies",
+              "prediction": null
+            }
+          ]
+        },
+        {
+          "option": 3,
+          "values": [
+            {
+              "name": "Alexander Isak",
+              "prediction": 16.94
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 11.77
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 9.52
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 8.65
+            },
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 8.27
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 7.79
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 7.22
+            },
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 5.76
+            },
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 4.95
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 2.73
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 2.51
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 2.12
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 1.9
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 1.1
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 1.06
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 0.93
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 0.83
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 0.55
+            },
+            {
+              "name": "Alisson Becker",
+              "prediction": 0.54
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.42
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 0.3
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.14
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 0.11
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 0.11
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 0.09
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 0.08
+            },
+            {
+              "name": "Giorgi Mamardashvili",
+              "prediction": 0.03
+            },
+            {
+              "name": "Vitezslav Jaros",
+              "prediction": 0.03
+            },
+            {
+              "name": "Freddie Woodman",
+              "prediction": 0.03
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            },
+            {
+              "name": "Harvey Davies",
+              "prediction": null
+            }
+          ]
+        },
+        {
+          "option": 4,
+          "values": [
+            {
+              "name": "Alexander Isak",
+              "prediction": 27.01
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 22.08
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 19.82
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 19.52
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 16.13
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 12.52
+            },
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 11.59
+            },
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 10.06
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 8.86
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 7.46
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 7.16
+            },
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 6.33
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 4.97
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 4.79
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 3.85
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 3.13
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 2.27
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 2.04
+            },
+            {
+              "name": "Alisson Becker",
+              "prediction": 0.81
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 0.15
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 0.05
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.04
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.02
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 0.01
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 0
+            },
+            {
+              "name": "Freddie Woodman",
+              "prediction": 0
+            },
+            {
+              "name": "Giorgi Mamardashvili",
+              "prediction": 0
+            },
+            {
+              "name": "Vitezslav Jaros",
+              "prediction": 0
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            },
+            {
+              "name": "Harvey Davies",
+              "prediction": null
+            }
+          ]
+        }
+      ]
+    },
+    "assist": {
+      "unit": "%",
+      "routes": [
+        {
+          "option": 1,
+          "values": [
+            {
+              "name": "Florian Wirtz",
+              "prediction": 15.2
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 14.5
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 13.51
+            },
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 11.77
+            },
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 7.39
+            },
+            {
+              "name": "Alexander Isak",
+              "prediction": 6.77
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 6.62
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 5.14
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 3.8
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 3.5
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 3.35
+            },
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 2.99
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 2.76
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 2.51
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 1.76
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 1.2
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 1.2
+            },
+            {
+              "name": "Alisson Becker",
+              "prediction": 1.2
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 0.97
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.55
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 0.53
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.4
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.38
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 0.33
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 0.23
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 0.23
+            },
+            {
+              "name": "Vitezslav Jaros",
+              "prediction": 0.12
+            },
+            {
+              "name": "Giorgi Mamardashvili",
+              "prediction": 0.11
+            },
+            {
+              "name": "Freddie Woodman",
+              "prediction": 0.11
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            },
+            {
+              "name": "Harvey Davies",
+              "prediction": null
+            }
+          ]
+        },
+        {
+          "option": 2,
+          "values": [
+            {
+              "name": "Florian Wirtz",
+              "prediction": 6.75
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 5.28
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 4.88
+            },
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 4.31
+            },
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 2.98
+            },
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 2.54
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 1.92
+            },
+            {
+              "name": "Alexander Isak",
+              "prediction": 1.9
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 1.51
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 1.45
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 1.35
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 1.2
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 0.75
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 0.66
+            },
+            {
+              "name": "Alisson Becker",
+              "prediction": 0.46
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 0.37
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 0.34
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 0.22
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 0.19
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 0.09
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.07
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.06
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.05
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 0.05
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 0.05
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 0.05
+            },
+            {
+              "name": "Giorgi Mamardashvili",
+              "prediction": 0.03
+            },
+            {
+              "name": "Freddie Woodman",
+              "prediction": 0.03
+            },
+            {
+              "name": "Vitezslav Jaros",
+              "prediction": 0.02
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            },
+            {
+              "name": "Harvey Davies",
+              "prediction": null
+            }
+          ]
+        },
+        {
+          "option": 3,
+          "values": [
+            {
+              "name": "Florian Wirtz",
+              "prediction": 21.66
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 18.85
+            },
+            {
+              "name": "Alexander Isak",
+              "prediction": 15.3
+            },
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 15.24
+            },
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 14.14
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 14.08
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 10.4
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 7.22
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 7.15
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 6.63
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 5.88
+            },
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 4.82
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 4.74
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 4.33
+            },
+            {
+              "name": "Alisson Becker",
+              "prediction": 3.89
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 3.86
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 3.31
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 3.12
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 2.29
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 1
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 0.64
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 0.38
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.37
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.04
+            },
+            {
+              "name": "Giorgi Mamardashvili",
+              "prediction": 0.02
+            },
+            {
+              "name": "Freddie Woodman",
+              "prediction": 0.02
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 0.01
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.01
+            },
+            {
+              "name": "Vitezslav Jaros",
+              "prediction": 0.01
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            },
+            {
+              "name": "Harvey Davies",
+              "prediction": null
+            }
+          ]
+        }
+      ]
+    },
+    "key_passes": {
+      "unit": "events",
+      "routes": [
+        {
+          "option": 1,
+          "values": [
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 1.89
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 1.48
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 1.15
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 0.88
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 0.73
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 0.72
+            },
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 0.7
+            },
+            {
+              "name": "Alexander Isak",
+              "prediction": 0.56
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 0.54
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 0.48
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 0.48
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 0.41
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 0.41
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 0.4
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 0.38
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 0.37
+            },
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 0.37
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.35
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 0.35
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 0.34
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 0.31
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 0.31
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.3
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 0.24
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.23
+            },
+            {
+              "name": "Vitezslav Jaros",
+              "prediction": 0.22
+            },
+            {
+              "name": "Alisson Becker",
+              "prediction": 0.21
+            },
+            {
+              "name": "Giorgi Mamardashvili",
+              "prediction": 0.19
+            },
+            {
+              "name": "Freddie Woodman",
+              "prediction": 0.17
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            },
+            {
+              "name": "Harvey Davies",
+              "prediction": null
+            }
+          ]
+        },
+        {
+          "option": 2,
+          "values": [
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 1.18
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 1.09
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 0.9
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 0.81
+            },
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 0.78
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 0.76
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 0.74
+            },
+            {
+              "name": "Alexander Isak",
+              "prediction": 0.74
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 0.73
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 0.69
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 0.68
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 0.67
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 0.67
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 0.67
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 0.66
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.66
+            },
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 0.65
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 0.65
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 0.64
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 0.63
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 0.62
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 0.59
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.58
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.57
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 0.56
+            },
+            {
+              "name": "Alisson Becker",
+              "prediction": 0.49
+            },
+            {
+              "name": "Freddie Woodman",
+              "prediction": 0.49
+            },
+            {
+              "name": "Vitezslav Jaros",
+              "prediction": 0.47
+            },
+            {
+              "name": "Giorgi Mamardashvili",
+              "prediction": 0.47
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            },
+            {
+              "name": "Harvey Davies",
+              "prediction": null
+            }
+          ]
+        },
+        {
+          "option": 3,
+          "values": [
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 1.79
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 1.47
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 1.14
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 0.8
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 0.73
+            },
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 0.67
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 0.65
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 0.49
+            },
+            {
+              "name": "Alexander Isak",
+              "prediction": 0.47
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 0.47
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 0.46
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 0.45
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 0.38
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 0.37
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 0.36
+            },
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 0.35
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 0.35
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 0.32
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 0.3
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.3
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 0.27
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 0.27
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.25
+            },
+            {
+              "name": "Alisson Becker",
+              "prediction": 0.23
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.21
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 0.19
+            },
+            {
+              "name": "Vitezslav Jaros",
+              "prediction": 0.19
+            },
+            {
+              "name": "Freddie Woodman",
+              "prediction": 0.16
+            },
+            {
+              "name": "Giorgi Mamardashvili",
+              "prediction": 0.16
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            },
+            {
+              "name": "Harvey Davies",
+              "prediction": null
+            }
+          ]
+        },
+        {
+          "option": 4,
+          "values": [
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 1.88
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 1.47
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 1.14
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 0.76
+            },
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 0.75
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 0.69
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 0.59
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 0.49
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 0.41
+            },
+            {
+              "name": "Alexander Isak",
+              "prediction": 0.41
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 0.41
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 0.4
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 0.4
+            },
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 0.38
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 0.32
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 0.3
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 0.3
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.28
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 0.24
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 0.24
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.22
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 0.2
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 0.2
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.18
+            },
+            {
+              "name": "Alisson Becker",
+              "prediction": 0.17
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 0.16
+            },
+            {
+              "name": "Vitezslav Jaros",
+              "prediction": 0.13
+            },
+            {
+              "name": "Freddie Woodman",
+              "prediction": 0.12
+            },
+            {
+              "name": "Giorgi Mamardashvili",
+              "prediction": 0.11
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            },
+            {
+              "name": "Harvey Davies",
+              "prediction": null
+            }
+          ]
+        },
+        {
+          "option": 5,
+          "values": [
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 2.07
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 1.62
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 1.21
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 1.21
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 1.19
+            },
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 0.84
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 0.68
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 0.64
+            },
+            {
+              "name": "Alexander Isak",
+              "prediction": 0.59
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 0.58
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 0.54
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 0.53
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 0.51
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 0.46
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 0.46
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 0.41
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 0.36
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.35
+            },
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 0.34
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.28
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 0.28
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 0.27
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 0.26
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.22
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 0.18
+            },
+            {
+              "name": "Alisson Becker",
+              "prediction": 0.12
+            },
+            {
+              "name": "Giorgi Mamardashvili",
+              "prediction": 0.09
+            },
+            {
+              "name": "Vitezslav Jaros",
+              "prediction": 0.08
+            },
+            {
+              "name": "Freddie Woodman",
+              "prediction": 0.08
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            },
+            {
+              "name": "Harvey Davies",
+              "prediction": null
+            }
+          ]
+        }
+      ]
+    },
+    "clearance_blocks": {
+      "unit": "events",
+      "routes": [
+        {
+          "option": 1,
+          "values": [
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 5.7
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 5.25
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 4.5
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 4.34
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 2.65
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 2.47
+            },
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 2.03
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 1.9
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 1.9
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 1.79
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 1.78
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 1.78
+            },
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 1.38
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 1.37
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 1.31
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 1.21
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 1.08
+            },
+            {
+              "name": "Alexander Isak",
+              "prediction": 1.02
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 1
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.91
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 0.85
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 0.81
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 0.78
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.69
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.65
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            }
+          ]
+        },
+        {
+          "option": 2,
+          "values": [
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 4.34
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 4.04
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 3.74
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 3.41
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 2.78
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 2.67
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 2.57
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 2.49
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 2.2
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 2.13
+            },
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 1.27
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 1.26
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 0.99
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 0.94
+            },
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 0.85
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 0.83
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 0.72
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.64
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 0.59
+            },
+            {
+              "name": "Alexander Isak",
+              "prediction": 0.56
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 0.47
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 0.46
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 0.42
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.41
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.38
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            }
+          ]
+        },
+        {
+          "option": 3,
+          "values": [
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 5.32
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 4.84
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 4.32
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 4.06
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 2.57
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 2.56
+            },
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 2
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 1.93
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 1.89
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 1.88
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 1.88
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 1.67
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 1.39
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 1.36
+            },
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 1.32
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 1.27
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 1.24
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 1.19
+            },
+            {
+              "name": "Alexander Isak",
+              "prediction": 1.08
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 1.04
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.96
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 0.92
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 0.89
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.75
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.75
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            }
+          ]
+        },
+        {
+          "option": 4,
+          "values": [
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 5.37
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 4.84
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 4.29
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 4.11
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 2.56
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 2.49
+            },
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 2.07
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 1.9
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 1.85
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 1.85
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 1.85
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 1.71
+            },
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 1.39
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 1.38
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 1.35
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 1.31
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 1.24
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 1.15
+            },
+            {
+              "name": "Alexander Isak",
+              "prediction": 1.13
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 1.02
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.93
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 0.91
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 0.89
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.73
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.72
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            }
+          ]
+        },
+        {
+          "option": 5,
+          "values": [
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 5.53
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 5.08
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 3.77
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 3.61
+            },
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 2.6
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 2.16
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 2.12
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 2.12
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 1.87
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 1.76
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 1.64
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 1.64
+            },
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 1.11
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.96
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 0.85
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 0.85
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 0.83
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 0.81
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.77
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.7
+            },
+            {
+              "name": "Alexander Isak",
+              "prediction": 0.67
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 0.66
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 0.65
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 0.64
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 0.61
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            }
+          ]
+        },
+        {
+          "option": 6,
+          "values": [
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 4.63
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 4.17
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 3.83
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 2.71
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 2.43
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 2.32
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 1.95
+            },
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 1.94
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 1.91
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 1.76
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 1.52
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 1.37
+            },
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 1.12
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 1.09
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.95
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 0.84
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 0.83
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 0.76
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 0.75
+            },
+            {
+              "name": "Alexander Isak",
+              "prediction": 0.7
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 0.65
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 0.64
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 0.63
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.55
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.49
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            }
+          ]
+        },
+        {
+          "option": 7,
+          "values": [
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 5.47
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 5.05
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 3.91
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 3.42
+            },
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 2.52
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 2
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 2
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 1.86
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 1.84
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 1.79
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 1.62
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 1.55
+            },
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 0.95
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 0.85
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 0.83
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.77
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 0.76
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 0.74
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 0.7
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.68
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.68
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 0.63
+            },
+            {
+              "name": "Alexander Isak",
+              "prediction": 0.63
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 0.59
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 0.59
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            }
+          ]
+        },
+        {
+          "option": 8,
+          "values": [
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 5.55
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 5.1
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 3.93
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 3.47
+            },
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 2.54
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 2
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 2
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 1.87
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 1.83
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 1.79
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 1.6
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 1.55
+            },
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 0.95
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 0.85
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 0.83
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.77
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 0.76
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 0.74
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 0.7
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.67
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.67
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 0.62
+            },
+            {
+              "name": "Alexander Isak",
+              "prediction": 0.62
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 0.58
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 0.57
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            }
+          ]
+        }
+      ]
+    },
+    "tackles": {
+      "unit": "events",
+      "routes": [
+        {
+          "option": 1,
+          "values": [
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 1.46
+            },
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 1.42
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 1.39
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 1.38
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 1.36
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 1.26
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 1.18
+            },
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 1.04
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 0.96
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 0.95
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 0.82
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 0.8
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 0.74
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 0.71
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 0.69
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 0.69
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 0.67
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 0.66
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 0.66
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.64
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 0.63
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 0.58
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.58
+            },
+            {
+              "name": "Alexander Isak",
+              "prediction": 0.55
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.48
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            }
+          ]
+        },
+        {
+          "option": 2,
+          "values": [
+            {
+              "name": "Milos Kerkez",
+              "prediction": 1.33
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 1.29
+            },
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 1.22
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 1.21
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 1.19
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 1.15
+            },
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 1.14
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 1.1
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 1.08
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 1.01
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 0.91
+            },
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 0.87
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 0.83
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 0.78
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 0.73
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 0.7
+            },
+            {
+              "name": "Alexander Isak",
+              "prediction": 0.69
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 0.65
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 0.64
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 0.64
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.57
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 0.57
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 0.53
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.42
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.41
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            }
+          ]
+        },
+        {
+          "option": 3,
+          "values": [
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 1.43
+            },
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 1.41
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 1.4
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 1.37
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 1.34
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 1.32
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 1.17
+            },
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 1.1
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 0.99
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 0.98
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 0.9
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 0.88
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 0.81
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 0.77
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 0.74
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 0.72
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 0.71
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 0.67
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 0.67
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 0.67
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.66
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.63
+            },
+            {
+              "name": "Alexander Isak",
+              "prediction": 0.55
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 0.55
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.49
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            }
+          ]
+        },
+        {
+          "option": 4,
+          "values": [
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 1.49
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 1.45
+            },
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 1.42
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 1.39
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 1.3
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 1.26
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 1.2
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 1.02
+            },
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 0.95
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 0.93
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 0.86
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 0.83
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 0.79
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 0.75
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 0.74
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 0.66
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 0.65
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 0.64
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 0.63
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.63
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 0.63
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.54
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 0.54
+            },
+            {
+              "name": "Alexander Isak",
+              "prediction": 0.52
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.46
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            }
+          ]
+        },
+        {
+          "option": 5,
+          "values": [
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 1.64
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 1.49
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 1.48
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 1.28
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 1.18
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 1.18
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 1.17
+            },
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 1.01
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 0.86
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 0.85
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 0.83
+            },
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 0.77
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 0.77
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 0.77
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 0.73
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 0.72
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 0.71
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.63
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 0.61
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 0.59
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 0.55
+            },
+            {
+              "name": "Alexander Isak",
+              "prediction": 0.54
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.51
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 0.47
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.47
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            }
+          ]
+        },
+        {
+          "option": 6,
+          "values": [
+            {
+              "name": "Milos Kerkez",
+              "prediction": 1.57
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 1.52
+            },
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 1.37
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 1.3
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 1.27
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 1.21
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 1.16
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 1.08
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 1.06
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 1.04
+            },
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 0.94
+            },
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 0.9
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 0.83
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 0.81
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 0.77
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 0.76
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.68
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 0.66
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 0.6
+            },
+            {
+              "name": "Alexander Isak",
+              "prediction": 0.56
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.53
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 0.53
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 0.5
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 0.46
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.45
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            }
+          ]
+        },
+        {
+          "option": 7,
+          "values": [
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 1.44
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 1.33
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 1.33
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 1.22
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 1.2
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 1.09
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 1.07
+            },
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 0.9
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 0.82
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 0.82
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 0.76
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 0.73
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 0.73
+            },
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 0.7
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 0.67
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 0.65
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 0.62
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 0.56
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.55
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 0.52
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 0.49
+            },
+            {
+              "name": "Alexander Isak",
+              "prediction": 0.48
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 0.43
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.42
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.42
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            }
+          ]
+        },
+        {
+          "option": 8,
+          "values": [
+            {
+              "name": "Alexis Mac Allister",
+              "prediction": 1.47
+            },
+            {
+              "name": "Jeremy Jacquet",
+              "prediction": 1.33
+            },
+            {
+              "name": "Milos Kerkez",
+              "prediction": 1.32
+            },
+            {
+              "name": "Bradley Barcola",
+              "prediction": 1.23
+            },
+            {
+              "name": "Florian Wirtz",
+              "prediction": 1.2
+            },
+            {
+              "name": "Ronald Araujo",
+              "prediction": 1.13
+            },
+            {
+              "name": "Conor Bradley",
+              "prediction": 1.12
+            },
+            {
+              "name": "Dominik Szoboszlai",
+              "prediction": 0.91
+            },
+            {
+              "name": "Cody Gakpo",
+              "prediction": 0.86
+            },
+            {
+              "name": "Ryan Gravenberch",
+              "prediction": 0.84
+            },
+            {
+              "name": "Jeremie Frimpong",
+              "prediction": 0.76
+            },
+            {
+              "name": "Luke Chambers",
+              "prediction": 0.74
+            },
+            {
+              "name": "Talla Ndiaye",
+              "prediction": 0.74
+            },
+            {
+              "name": "James McConnell",
+              "prediction": 0.72
+            },
+            {
+              "name": "Trey Nyoni",
+              "prediction": 0.72
+            },
+            {
+              "name": "Virgil van Dijk",
+              "prediction": 0.66
+            },
+            {
+              "name": "Kostas Tsimikas",
+              "prediction": 0.64
+            },
+            {
+              "name": "Wataru Endo",
+              "prediction": 0.57
+            },
+            {
+              "name": "Victor Munoz",
+              "prediction": 0.57
+            },
+            {
+              "name": "Joe Gomez",
+              "prediction": 0.57
+            },
+            {
+              "name": "Alexander Isak",
+              "prediction": 0.5
+            },
+            {
+              "name": "Rio Ngumoha",
+              "prediction": 0.48
+            },
+            {
+              "name": "Hugo Ekitike",
+              "prediction": 0.41
+            },
+            {
+              "name": "Lewis Koumas",
+              "prediction": 0.41
+            },
+            {
+              "name": "Federico Chiesa",
+              "prediction": 0.39
+            },
+            {
+              "name": "Giovanni Leoni",
+              "prediction": null
+            }
+          ]
+        }
+      ]
+    },
+    "keeper_shot_value": {
+      "unit": "goals",
+      "routes": [
+        {
+          "option": 1,
+          "values": [
+            {
+              "name": "Alisson Becker",
+              "prediction": 0.08
+            },
+            {
+              "name": "Giorgi Mamardashvili",
+              "prediction": -0.47
+            },
+            {
+              "name": "Freddie Woodman",
+              "prediction": -0.56
+            },
+            {
+              "name": "Vitezslav Jaros",
+              "prediction": -0.56
+            }
+          ]
+        },
+        {
+          "option": 2,
+          "values": [
+            {
+              "name": "Alisson Becker",
+              "prediction": 0.61
+            },
+            {
+              "name": "Vitezslav Jaros",
+              "prediction": -0.18
+            },
+            {
+              "name": "Freddie Woodman",
+              "prediction": -0.24
+            },
+            {
+              "name": "Giorgi Mamardashvili",
+              "prediction": -0.25
+            }
+          ]
+        },
+        {
+          "option": 3,
+          "values": [
+            {
+              "name": "Alisson Becker",
+              "prediction": 0.48
+            },
+            {
+              "name": "Giorgi Mamardashvili",
+              "prediction": 0.12
+            },
+            {
+              "name": "Freddie Woodman",
+              "prediction": 0.09
+            },
+            {
+              "name": "Vitezslav Jaros",
+              "prediction": 0.09
+            }
+          ]
+        },
+        {
+          "option": 4,
+          "values": [
+            {
+              "name": "Alisson Becker",
+              "prediction": 0.63
+            },
+            {
+              "name": "Vitezslav Jaros",
+              "prediction": -0.08
+            },
+            {
+              "name": "Giorgi Mamardashvili",
+              "prediction": -0.19
+            },
+            {
+              "name": "Freddie Woodman",
+              "prediction": -0.21
+            }
+          ]
+        },
+        {
+          "option": 5,
+          "values": [
+            {
+              "name": "Alisson Becker",
+              "prediction": 0.11
+            },
+            {
+              "name": "Vitezslav Jaros",
+              "prediction": 0.07
+            },
+            {
+              "name": "Giorgi Mamardashvili",
+              "prediction": 0.03
+            },
+            {
+              "name": "Freddie Woodman",
+              "prediction": 0.02
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "score_archive": [
+    {
+      "date": "2026-12-26",
+      "opponent": "Hull City",
+      "home": false,
+      "competition": "Premier League",
+      "score": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "opponent": "Tottenham",
+      "home": true,
+      "competition": "Premier League",
+      "score": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "opponent": "Leeds United",
+      "home": true,
+      "competition": "Premier League",
+      "score": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "opponent": "Chelsea",
+      "home": false,
+      "competition": "Premier League",
+      "score": [
+        [
+          1,
+          0
+        ],
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "opponent": "Manchester United",
+      "home": true,
+      "competition": "Premier League",
+      "score": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "date": "2026-11-08",
+      "opponent": "Crystal Palace",
+      "home": false,
+      "competition": "Premier League",
+      "score": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "date": "2026-11-01",
+      "opponent": "Arsenal",
+      "home": true,
+      "competition": "Premier League",
+      "score": [
+        [
+          1,
+          1
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "date": "2026-10-25",
+      "opponent": "Brighton",
+      "home": true,
+      "competition": "Premier League",
+      "score": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "date": "2026-10-17",
+      "opponent": "Brentford",
+      "home": false,
+      "competition": "Premier League",
+      "score": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "date": "2026-10-11",
+      "opponent": "Manchester City",
+      "home": true,
+      "competition": "Premier League",
+      "score": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "date": "2026-09-20",
+      "opponent": "Bournemouth",
+      "home": false,
+      "competition": "Premier League",
+      "score": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    },
+    {
+      "date": "2026-09-12",
+      "opponent": "Fulham",
+      "home": true,
+      "competition": "Premier League",
+      "score": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "date": "2026-09-04",
+      "opponent": "Ipswich Town",
+      "home": false,
+      "competition": "Premier League",
+      "score": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "date": "2026-08-29",
+      "opponent": "Nottingham Forest",
+      "home": true,
+      "competition": "Premier League",
+      "score": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "date": "2026-08-23",
+      "opponent": "Newcastle United",
+      "home": false,
+      "competition": "Premier League",
+      "score": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          0
+        ]
+      ]
+    }
+  ]
+}

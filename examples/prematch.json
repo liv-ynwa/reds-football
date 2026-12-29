@@ -1,0 +1,433 @@
+{
+  "as_of": "2030-01-24T12:00:00Z",
+  "kickoff": "2030-01-25T15:00:00Z",
+  "home": true,
+  "opponent_context": {
+    "defender_duel_rate": 0.54,
+    "defender_interceptions90": 1.1,
+    "keeper_saves90": 2.5,
+    "last_match_days_ago": 6.875,
+    "matches_used": 3
+  },
+  "own": [
+    {
+      "played_at": "2030-01-02T15:00:00Z",
+      "available_at": "2030-01-03T12:00:00Z",
+      "stats": {
+        "home": 0,
+        "gf": 0,
+        "ga": 0,
+        "shots": 12,
+        "opp_shots": 8,
+        "sot": 5,
+        "opp_sot": 4,
+        "xg": 1.4,
+        "opp_xg": 1.2,
+        "gap_days": 7,
+        "passes": 479,
+        "assists": 0,
+        "interceptions": 10,
+        "tackles": 13,
+        "corners": 5,
+        "possession": 51,
+        "fouls": 11
+      },
+      "roster": [
+        {
+          "appeared": 1,
+          "starter": 1,
+          "minutes": 90,
+          "role_G": 1,
+          "role_D": 0,
+          "role_F": 0,
+          "role_M": 0,
+          "saves": 3
+        },
+        {
+          "appeared": 1,
+          "starter": 1,
+          "minutes": 82,
+          "role_M": 1,
+          "role_D": 0,
+          "role_F": 0,
+          "role_G": 0,
+          "shots_total": 2,
+          "passes_key": 1
+        }
+      ]
+    },
+    {
+      "played_at": "2030-01-10T15:00:00Z",
+      "available_at": "2030-01-11T12:00:00Z",
+      "stats": {
+        "home": 1,
+        "gf": 1,
+        "ga": 0,
+        "shots": 13,
+        "opp_shots": 8,
+        "sot": 5,
+        "opp_sot": 4,
+        "xg": 1.4,
+        "opp_xg": 1.2,
+        "gap_days": 7,
+        "passes": 479,
+        "assists": 0,
+        "interceptions": 10,
+        "tackles": 13,
+        "corners": 5,
+        "possession": 51,
+        "fouls": 11
+      },
+      "roster": [
+        {
+          "appeared": 1,
+          "starter": 1,
+          "minutes": 90,
+          "role_G": 1,
+          "role_D": 0,
+          "role_F": 0,
+          "role_M": 0,
+          "saves": 3
+        },
+        {
+          "appeared": 1,
+          "starter": 1,
+          "minutes": 82,
+          "role_M": 1,
+          "role_D": 0,
+          "role_F": 0,
+          "role_G": 0,
+          "shots_total": 2,
+          "passes_key": 1
+        }
+      ]
+    },
+    {
+      "played_at": "2030-01-17T15:00:00Z",
+      "available_at": "2030-01-18T12:00:00Z",
+      "stats": {
+        "home": 0,
+        "gf": 2,
+        "ga": 0,
+        "shots": 14,
+        "opp_shots": 8,
+        "sot": 5,
+        "opp_sot": 4,
+        "xg": 1.4,
+        "opp_xg": 1.2,
+        "gap_days": 7,
+        "passes": 479,
+        "assists": 0,
+        "interceptions": 10,
+        "tackles": 13,
+        "corners": 5,
+        "possession": 51,
+        "fouls": 11
+      },
+      "roster": [
+        {
+          "appeared": 1,
+          "starter": 1,
+          "minutes": 90,
+          "role_G": 1,
+          "role_D": 0,
+          "role_F": 0,
+          "role_M": 0,
+          "saves": 3
+        },
+        {
+          "appeared": 1,
+          "starter": 1,
+          "minutes": 82,
+          "role_M": 1,
+          "role_D": 0,
+          "role_F": 0,
+          "role_G": 0,
+          "shots_total": 2,
+          "passes_key": 1
+        }
+      ]
+    }
+  ],
+  "opponent": [
+    {
+      "played_at": "2030-01-02T15:00:00Z",
+      "available_at": "2030-01-03T12:00:00Z",
+      "stats": {
+        "home": 0,
+        "gf": 1,
+        "ga": 1,
+        "shots": 12,
+        "opp_shots": 9,
+        "sot": 5,
+        "opp_sot": 4,
+        "xg": 1.4,
+        "opp_xg": 1.3,
+        "gap_days": 7,
+        "passes": 479,
+        "assists": 0,
+        "interceptions": 10,
+        "tackles": 13,
+        "corners": 5,
+        "possession": 51,
+        "fouls": 11
+      },
+      "roster": [
+        {
+          "appeared": 1,
+          "starter": 1,
+          "minutes": 90,
+          "role_G": 1,
+          "role_D": 0,
+          "role_F": 0,
+          "role_M": 0,
+          "saves": 3
+        },
+        {
+          "appeared": 1,
+          "starter": 1,
+          "minutes": 82,
+          "role_M": 1,
+          "role_D": 0,
+          "role_F": 0,
+          "role_G": 0,
+          "shots_total": 2,
+          "passes_key": 1
+        }
+      ]
+    },
+    {
+      "played_at": "2030-01-10T15:00:00Z",
+      "available_at": "2030-01-11T12:00:00Z",
+      "stats": {
+        "home": 1,
+        "gf": 2,
+        "ga": 1,
+        "shots": 13,
+        "opp_shots": 9,
+        "sot": 5,
+        "opp_sot": 4,
+        "xg": 1.4,
+        "opp_xg": 1.3,
+        "gap_days": 7,
+        "passes": 479,
+        "assists": 0,
+        "interceptions": 10,
+        "tackles": 13,
+        "corners": 5,
+        "possession": 51,
+        "fouls": 11
+      },
+      "roster": [
+        {
+          "appeared": 1,
+          "starter": 1,
+          "minutes": 90,
+          "role_G": 1,
+          "role_D": 0,
+          "role_F": 0,
+          "role_M": 0,
+          "saves": 3
+        },
+        {
+          "appeared": 1,
+          "starter": 1,
+          "minutes": 82,
+          "role_M": 1,
+          "role_D": 0,
+          "role_F": 0,
+          "role_G": 0,
+          "shots_total": 2,
+          "passes_key": 1
+        }
+      ]
+    },
+    {
+      "played_at": "2030-01-17T15:00:00Z",
+      "available_at": "2030-01-18T12:00:00Z",
+      "stats": {
+        "home": 0,
+        "gf": 0,
+        "ga": 1,
+        "shots": 14,
+        "opp_shots": 9,
+        "sot": 5,
+        "opp_sot": 4,
+        "xg": 1.4,
+        "opp_xg": 1.3,
+        "gap_days": 7,
+        "passes": 479,
+        "assists": 0,
+        "interceptions": 10,
+        "tackles": 13,
+        "corners": 5,
+        "possession": 51,
+        "fouls": 11
+      },
+      "roster": [
+        {
+          "appeared": 1,
+          "starter": 1,
+          "minutes": 90,
+          "role_G": 1,
+          "role_D": 0,
+          "role_F": 0,
+          "role_M": 0,
+          "saves": 3
+        },
+        {
+          "appeared": 1,
+          "starter": 1,
+          "minutes": 82,
+          "role_M": 1,
+          "role_D": 0,
+          "role_F": 0,
+          "role_G": 0,
+          "shots_total": 2,
+          "passes_key": 1
+        }
+      ]
+    }
+  ],
+  "players": [
+    {
+      "name": "Example midfielder",
+      "role": "M",
+      "creation": {
+        "player_key_passes": 1.3,
+        "player_expected_assists": 0.14,
+        "player_crosses": 2,
+        "player_minutes_played": 84,
+        "opponent_blocks": 0.3
+      },
+      "history": [
+        {
+          "played_at": "2030-01-02T15:00:00Z",
+          "available_at": "2030-01-03T12:00:00Z",
+          "stats": {
+            "goals": 0,
+            "assists": 0,
+            "started": 1,
+            "appeared": 1,
+            "minutes": 82,
+            "shots": 2,
+            "sot": 0,
+            "key_passes": 0,
+            "xg": 0.16,
+            "box_touches": 3,
+            "crosses": 2,
+            "aerial_won": 1,
+            "aerial_total": 2,
+            "tackles": 2,
+            "clearance_blocks": 1
+          }
+        },
+        {
+          "played_at": "2030-01-10T15:00:00Z",
+          "available_at": "2030-01-11T12:00:00Z",
+          "stats": {
+            "goals": 0,
+            "assists": 1,
+            "started": 1,
+            "appeared": 1,
+            "minutes": 82,
+            "shots": 2,
+            "sot": 1,
+            "key_passes": 1,
+            "xg": 0.16,
+            "box_touches": 3,
+            "crosses": 2,
+            "aerial_won": 1,
+            "aerial_total": 2,
+            "tackles": 2,
+            "clearance_blocks": 1
+          }
+        },
+        {
+          "played_at": "2030-01-17T15:00:00Z",
+          "available_at": "2030-01-18T12:00:00Z",
+          "stats": {
+            "goals": 0,
+            "assists": 0,
+            "started": 1,
+            "appeared": 1,
+            "minutes": 82,
+            "shots": 2,
+            "sot": 0,
+            "key_passes": 2,
+            "xg": 0.16,
+            "box_touches": 3,
+            "crosses": 2,
+            "aerial_won": 1,
+            "aerial_total": 2,
+            "tackles": 2,
+            "clearance_blocks": 1
+          }
+        }
+      ]
+    },
+    {
+      "name": "Example keeper",
+      "role": "G",
+      "history": [
+        {
+          "played_at": "2030-01-02T15:00:00Z",
+          "available_at": "2030-01-03T12:00:00Z",
+          "stats": {
+            "goals": 0,
+            "assists": 0,
+            "started": 1,
+            "appeared": 1,
+            "minutes": 90,
+            "shots": 0,
+            "sot": 0,
+            "key_passes": 0,
+            "keeper_shot_value": -0.2,
+            "keeper_sweeper": 1,
+            "keeper_high_claim": null,
+            "keeper_sweeper_n": 1,
+            "keeper_high_claim_n": 0
+          }
+        },
+        {
+          "played_at": "2030-01-10T15:00:00Z",
+          "available_at": "2030-01-11T12:00:00Z",
+          "stats": {
+            "goals": 0,
+            "assists": 0,
+            "started": 1,
+            "appeared": 1,
+            "minutes": 90,
+            "shots": 0,
+            "sot": 0,
+            "key_passes": 0,
+            "keeper_shot_value": 0.3,
+            "keeper_sweeper": 1,
+            "keeper_high_claim": null,
+            "keeper_sweeper_n": 1,
+            "keeper_high_claim_n": 0
+          }
+        },
+        {
+          "played_at": "2030-01-17T15:00:00Z",
+          "available_at": "2030-01-18T12:00:00Z",
+          "stats": {
+            "goals": 0,
+            "assists": 0,
+            "started": 1,
+            "appeared": 1,
+            "minutes": 90,
+            "shots": 0,
+            "sot": 0,
+            "key_passes": 0,
+            "keeper_shot_value": 0.1,
+            "keeper_sweeper": 1,
+            "keeper_high_claim": null,
+            "keeper_sweeper_n": 1,
+            "keeper_high_claim_n": 0
+          }
+        }
+      ]
+    }
+  ]
+}
