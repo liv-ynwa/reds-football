@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-102 -102 204 204" role="img" aria-label="Football">
+  <defs>
+    <radialGradient id="leather" cx="32%" cy="25%" r="79%">
+      <stop stop-color="#fffdf3"/><stop offset=".72" stop-color="#ffe6b1"/><stop offset="1" stop-color="#c38455"/>
+    </radialGradient>
+    <radialGradient id="ink" cx=".32" cy=".25" r=".8">
+      <stop stop-color="#74203a"/><stop offset="1" stop-color="#390b1c"/>
+    </radialGradient>
+    <clipPath id="edge"><circle r="99"/></clipPath>
+    <g id="seam" fill="none" stroke="#511027" stroke-linejoin="round" stroke-width="1.7">
+      <path d="M0-32 Q-2-49 0-63 M-25-83 Q-36-79-43-78 L-53-91 M-43-78 Q-57-64-71.2-49.5"/>
+      <path fill="#4b1024" d="M0-63 Q-14-69-25-83 Q-15-94 0-100 Q15-94 25-83 Q14-69 0-63Z"/>
+    </g>
+  </defs>
+  <circle r="99" fill="url(#leather)" stroke="#420e1f" stroke-width="3"/>
+  <g clip-path="url(#edge)" transform="rotate(16)">
+    <use href="#seam"/><use href="#seam" transform="rotate(72)"/>
+    <use href="#seam" transform="rotate(144)"/><use href="#seam" transform="rotate(216)"/>
+    <use href="#seam" transform="rotate(288)"/>
+    <path d="M0-32 30.4-9.9 18.8 25.9H-18.8L-30.4-9.9Z" fill="url(#ink)" stroke="#491327" stroke-width="2"/>
+    <path d="M-26-9 0-28 26-9" fill="none" stroke="#ffdda0" stroke-width="1.4" opacity=".36"/>
+  </g>
+</svg>
