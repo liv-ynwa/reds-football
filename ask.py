@@ -21,6 +21,10 @@ RULES = [
 ]
 
 
+class NeedsDocument(ValueError):
+    pass
+
+
 def ask(prompt, inputs=None):
     if not isinstance(prompt, str) or not prompt.strip() or len(prompt) > 250:
         raise ValueError("Expected a short question")
@@ -41,7 +45,7 @@ def ask(prompt, inputs=None):
         model = "minutes_forest"
     if model:
         if not isinstance(inputs, dict):
-            raise ValueError(
+            raise NeedsDocument(
                 "Provide the matching Question input document, or explicitly choose --demo"
             )
         cases = [

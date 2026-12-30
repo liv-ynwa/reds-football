@@ -2,6 +2,8 @@
 
 import argparse
 import json
+import sys
+from inputs import inspect
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -38,13 +40,40 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("family", nargs="?", choices=list(FILES))
     parser.add_argument("input", type=Path, nargs="?")
+    parser.add_argument(
+        "--report",
+        action="store_true",
+        help="Include input coverage alongside predictions",
+    )
     args = parser.parse_args()
     try:
-        result = (
-            run(args.family, args.input)
-            if args.family
-            else {key: run(key) for key in FILES}
-        )
+        if args.input and not args.family:
+            parser.error("Select a family for your input")
+        result = {}
+        for family in [args.family] if args.family else FILES:
+            doc = json.loads(
+                (
+                    args.input or ROOT / "examples" / (FILES[family] + ".json")
+                ).read_bytes()
+            )
+            quality = inspect(family, doc)
+            if quality["warnings"] and not args.report:
+                print(
+                    f"{family}: {quality['recommended_use']}. Run with --report to inspect input coverage.",
+                    file=sys.stderr,
+                )
+            output = infer(family, doc)
+            result[family] = (
+                dict(
+                    output=output,
+                    input_quality=quality,
+                    fictional_example=not args.input,
+                )
+                if args.report
+                else output
+            )
+        if args.family:
+            result = result[args.family]
         print(json.dumps(result, indent=2, allow_nan=False))
     except (
         OSError,

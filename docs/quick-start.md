@@ -14,6 +14,16 @@ python3 evaluate.py
 
 For this edition the most recent archived estimate is 20.61% against Hull City. Use [history filters](history.md) to change the date, player, metric or forecast option.
 
+## Check your inputs offline
+
+```sh
+python3 inputs.py team_outlook examples/team_outlook.json
+python3 inputs.py redadv examples/prematch.json
+python3 inputs.py question examples/question.json
+```
+
+These checks need only the Python standard library. Inspect missing feature groups and [option definitions](routes.md) before interpreting output. The supplied examples are fictional.
+
 ## Run the models
 
 Use Python 3.13 and the pinned environment for all three families. The examples use fictional data.
@@ -24,7 +34,7 @@ python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt
 python tools/verify.py
-python run.py team_outlook examples/team_outlook.json
+python run.py team_outlook examples/team_outlook.json --report
 python run.py redadv examples/prematch.json
 python run.py question examples/question.json
 ```

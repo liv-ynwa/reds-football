@@ -5,44 +5,7 @@ import torch
 from torch import nn
 from torch.nn.utils.rnn import pack_padded_sequence
 
-STATS = (
-    "home",
-    "gf",
-    "ga",
-    "shots",
-    "shots_against",
-    "sot",
-    "sot_against",
-    "xg",
-    "xga",
-    "fouls",
-    "opponent_fouls",
-    "yellow",
-    "opponent_yellow",
-    "red",
-    "opponent_red",
-    "rest_days",
-    "possession",
-    "passes",
-    "interceptions",
-    "duels_won",
-    "tackles",
-)
-SEGMENTS = (
-    "yellow",
-    "opponent_yellow",
-    "red",
-    "opponent_red",
-    "gf",
-    "ga",
-    "shots",
-    "shots_against",
-    "xg",
-    "xga",
-    "manpower_end",
-    "coarse_clock",
-)
-CONTEXT = ("home", "own_rest_days", "opponent_rest_days")
+from .columns import STATS, SEGMENTS, CONTEXT
 
 
 class Scaler:

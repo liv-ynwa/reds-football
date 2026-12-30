@@ -1,4 +1,4 @@
-# REDS Model Card and Forecast Evaluation · 1.0.0
+# REDS Model Card and Forecast Evaluation · 1.1.0
 
 REDS supports noncommercial research on football forecasting. Inputs are user-supplied. No provider access, live squad resolution, original training histories or score reference system is included. The Football Questions input validator checks chronology and the previous season length. Identity mappings, unavailable context and changed data coverage can materially affect estimates. No fairness, calibration or cross-league generalization guarantee is established. Do not use for wagering decisions.
 
@@ -55,3 +55,12 @@ Keep every player and both sides of a match in the same chronological fold. Fit 
 ## Snapshot provenance
 
 The source URL, Git blob identifier and UTC publication time in the JSON identify the public edition used for projection. The identifier refers to the source file. The smaller projection has its own SHA-256 digest in the manifest. Options are one-based and local to each metric. Option 1 is primary. Null means no published value. Historical score selections include the featured match once. The fixture date is the edition's date field, not a local kickoff timestamp.
+
+
+## Input sensitivity and local scoring
+
+In the fictional Team Outlook example, the one-match point is 48 with mass 0.4990 and the three-match point is 44 with mass 0.6792. Keeping only home, gf, ga, shots, shots_against, sot, sot_against, possession, fouls, yellow and red in each stats row and removing segments, extra and context changes those to 54 with mass 0.7144 and 52 with mass 0.8717. Expected yellow cards change from 0.946 to 1.374. This is one software sensitivity test with no observed outcome. It does not estimate predictive performance.
+
+Across the three style forests, season factors account for 57.9%, 60.9% and 54.9% of non-leaf splits. On the original fictional example, 196, 189 and 189 trees out of 200 per horizon traverse at least one missing season factor. Split counts cannot measure accuracy loss. Check [feature coverage](guide.md) before interpretation.
+
+Run `python3 evaluate.py --holdout examples/holdout.json` for a [fictional example](../examples/holdout.json). Each target accepts pairs in prediction, observation order. Supply probabilities as fractions, dividing saved percentages by 100. For match_score use two nonnegative integer pairs in the same team order. The report counts exact and direction matches and averages the absolute error over both sides. For style use a stable ID, short label or archive label from the [catalogue](routes.md). Evaluate each horizon separately. The calculator reads your file locally and reports only aggregate values. Keep missing outcomes out of the pairs and report their count separately. The state scoring reference is excluded, so independent state evaluation requires compatible labels.

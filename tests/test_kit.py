@@ -58,10 +58,13 @@ class Kit(unittest.TestCase):
         self.assertEqual((count, missing), (768, 40))
 
     def test_away_and_filter(self):
-        self.assertFalse(lookup()["home"])
-        self.assertEqual(lookup()["values"], [2, 1])
+        self.assertFalse(lookup(edition="legacy")["home"])
+        self.assertEqual(lookup(edition="legacy")["values"], [2, 1])
         self.assertEqual(
-            lookup("scores", player="ISAK")["values"][0]["prediction"], 20.61
+            lookup("scores", player="ISAK", edition="legacy")["values"][0][
+                "prediction"
+            ],
+            20.61,
         )
         self.assertEqual(lookup("scores", player="Unknown Example")["values"], [])
         with self.assertRaises(ValueError):
@@ -74,9 +77,9 @@ class Kit(unittest.TestCase):
         requests = [
             ("initialize", {"protocolVersion": "2025-06-18"}),
             ("tools/list", {}),
-            call("get_edition"),
-            call("get_prediction", metric="scores", player="Isak"),
-            call("list_score_forecasts"),
+            call("get_edition", edition="bundled"),
+            call("get_prediction", metric="scores", player="Isak", edition="bundled"),
+            call("list_score_forecasts", edition="bundled"),
             call("get_prediction", metric="x"),
         ]
         lines = [
@@ -95,10 +98,10 @@ class Kit(unittest.TestCase):
         self.assertEqual(len(replies), 6)
         self.assertEqual(replies[0]["protocolVersion"], "2025-06-18")
         self.assertEqual(len(replies[1]["tools"]), 6)
-        self.assertIn("Hull City", replies[2]["content"][0]["text"])
-        self.assertIn("20.61", replies[3]["content"][0]["text"])
+        self.assertIn("Aston Villa", replies[2]["content"][0]["text"])
+        self.assertIn("22.89", replies[3]["content"][0]["text"])
         self.assertEqual(
-            len(json.loads(replies[4]["content"][0]["text"])["forecasts"]), 15
+            len(json.loads(replies[4]["content"][0]["text"])["forecasts"]), 16
         )
         self.assertTrue(replies[5]["isError"])
 

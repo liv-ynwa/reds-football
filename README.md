@@ -2,7 +2,7 @@
 
 [Quick start](docs/quick-start.md) · [Team Outlook](docs/team-outlook.md) · [Player and Score Forecasts](docs/inference.md) · [Football Questions](docs/question.md) · [MCP](docs/mcp.md) · [Notices](NOTICE.md)
 
-**Version 1.0.0** · [Noncommercial research license](LICENSE.md) · [Model card and evaluation](docs/model-card.md)
+**Version 1.1.0** · [Noncommercial research license](LICENSE.md) · [Model card and evaluation](docs/model-card.md)
 
 The license takes effect on the first official publication of this version. Commercial use requires separate written permission.
 
@@ -14,16 +14,18 @@ REDS includes 16 pretrained targets in three families. It contains inference cod
 | Player and Score Forecasts | `redadv` | Scoring, assists, key passes, clearances plus blocks, tackles, keeper shot value, score | [Pre-match records](examples/prematch.json) |
 | Football Questions | `question` | Player judgment, collective judgment, season minutes | [Comparison requests](examples/question.json) |
 
-## Try the forecast archive first
+## Start offline
 
-Clone the repository or download the [version 1.0.0 source archive](https://github.com/liv-ynwa/reds-football/releases/tag/v1.0.0). To explore the interface without installing Python, open the [interactive component gallery](https://liv-ynwa.github.io/reds-football/).
+Use the extracted version 1.1.0 directory. Local predictions, archived forecasts, all 12 [component examples](docs/components.md) and the stdio server work offline once their dependencies are installed. No account, API key or remote MCP connection is required.
 
-```sh
-git clone https://github.com/liv-ynwa/reds-football.git reds-open
-cd reds-open
-```
+## What changed in 1.1.0
 
-No install is needed for the following commands on Python 3.10+. Use [history](docs/history.md) for the 15,194 records in the 28 December edition and any subsequent local refresh. The older forecast.py interface remains fixed to 26 December. [Questions](docs/question.md) are a separately reviewed snapshot.
+- [All match queries](docs/history.md) share the newest local edition. Pin a digest to keep several calls consistent during an update.
+- [Check inputs before installing PyTorch](docs/guide.md). Use `python3 inputs.py team_outlook examples/team_outlook.json`. The report separates missing features from model uncertainty.
+- Look up [every option and style class](docs/routes.md), examine [evaluation limits](docs/model-card.md) and try the [synthetic calibration exercise](docs/training.md).
+- [MCP](docs/mcp.md) reports input errors with field paths and can run a question example with explicit consent. Network access is optional.
+
+No install is needed for the following commands on Python 3.10+. Use [history](docs/history.md) for the 15,194 records in the 28 December edition and any subsequent local refresh. Use `python3 forecast.py --edition legacy` for the fixed 26 December example. [Questions](docs/question.md) are a separately reviewed snapshot.
 
 ```sh
 python3 history.py scores --player Isak --limit 10
@@ -35,9 +37,9 @@ python3 evaluate.py
 
 For an optional refresh run `python3 history.py --update`. For ongoing updates while the process runs use `python3 history.py --watch 60`. Neither command changes packaged files. See the [input guide](docs/guide.md), [evaluation](docs/model-card.md), [MCP configuration](docs/mcp.md) and [component gallery](docs/components.md).
 
-## Connect an MCP client
+## Use MCP offline or query the existing hosted service
 
-For live forecasts, add `https://mcp.redhalflab.com/mcp` as a Streamable HTTP server and ask for the next fixture and the team's expected form. For offline inference on your own inputs, install the dependencies below and follow the [local stdio setup](docs/mcp.md). The two servers have different tools and data editions.
+Follow the [local stdio setup](docs/mcp.md) to run models with your own inputs. For live reports only, connect to the existing Ask REDS endpoint at `https://mcp.redhalflab.com/mcp` using Streamable HTTP. The two modes have different tools and data editions.
 
 ## Family names in code
 
@@ -65,12 +67,12 @@ From the extracted directory, use Python 3.10+ with no extra dependencies. All e
 
 ```sh
 python3 forecast.py
-python3 forecast.py scores --player Isak
+python3 forecast.py scores --player Isak --edition legacy
 python3 forecast.py tackles --option 2
 python3 -m unittest discover -s tests
 ```
 
-The bundled edition was published on 26 December 2026 at 05:41 UTC. It lists Hull City at home. The primary score array is `[2, 1]` in Liverpool-first order. A home-first card should display **Hull City 1–2 Liverpool**. The primary Alexander Isak forecast is **20.61%** for at least one goal. These are saved predictions. The [current feed](https://liv-ynwa.github.io/redadv/data/matchday.json) can change independently.
+The legacy edition was published on 26 December 2026 at 05:41 UTC. It lists Hull City at home. The primary score array is `[2, 1]` in Liverpool-first order. A home-first card should display **Hull City 1–2 Liverpool**. The primary Alexander Isak forecast is **20.61%** for at least one goal. These are saved predictions. The [current feed](https://liv-ynwa.github.io/redadv/data/matchday.json) can change independently.
 
 | File | What you can use |
 | --- | --- |

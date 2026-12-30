@@ -1,6 +1,7 @@
 """Query a prediction-only edition or explicitly refresh it from the public feed."""
 import argparse
 import gzip
+from catalog import VERSION, STYLE_ID, STYLE_LABELS, OPTIONS, route
 import time
 import sys
 import io
@@ -80,7 +81,8 @@ def project(raw):
     for f in day["fixtures"]:
         for i, p in enumerate(f.get("score") or [], 1):
             check(
-                len(p) == 2
+                i <= len(OPTIONS["match_score"])
+                and len(p) == 2
                 and all(type(n) is int and 0 <= n <= 50 for n in p)
                 and type(f["home"]) is bool
             )
@@ -241,6 +243,8 @@ def summary(d):
 
 def load(edition="latest"):
     base = json.loads((DATA / "history.json").read_bytes())
+    if not isinstance(edition, str):
+        raise ValueError("Expected latest, bundled or a source SHA-256")
     if edition == "bundled":
         return base
     if edition != "latest" and not re.fullmatch("[a-f0-9]{64}", edition):
@@ -248,9 +252,12 @@ def load(edition="latest"):
     if edition == base["source_sha256"]:
         return base
     best = base if edition == "latest" else None
+    check(not CACHE.is_symlink())
     for file in CACHE.glob("*.json"):
+        check(not file.is_symlink())
         if edition != "latest" and not file.name.startswith(edition + "-"):
             continue
+        check(file.is_file() and file.stat().st_size <= 2 * LIMIT)
         raw = file.read_bytes()
         doc = json.loads(raw)
         check(file.name == filename(doc, raw) and doc["source"] == URL)
@@ -287,7 +294,10 @@ class NoRedirect(urllib.request.HTTPRedirectHandler):
 
 
 def fetch():
-    request = urllib.request.Request(URL, headers={"Accept-Encoding": "gzip"})
+    request = urllib.request.Request(
+        URL,
+        headers={"Accept-Encoding": "gzip", "User-Agent": "REDS-Football/" + VERSION},
+    )
     with urllib.request.build_opener(NoRedirect).open(request, timeout=90) as response:
         check(response.status == 200)
         body = response.read(LIMIT + 1)
@@ -355,7 +365,14 @@ def query(
         and date_from <= r["date"] <= date_to
         and (not kind or r["kind"] == kind)
     ]
+    metadata = {}
+    if metric in OPTIONS and option <= len(OPTIONS[metric]):
+        metadata["route"] = route(metric, option)
+    if metric == "style":
+        metadata["classes"] = STYLE_LABELS
+        hits = [dict(r, style_id=STYLE_ID.get(r["prediction"])) for r in hits]
     return dict(
+        **metadata,
         published_at=d["published_at"],
         source_sha256=d["source_sha256"],
         unit=UNITS[metric],

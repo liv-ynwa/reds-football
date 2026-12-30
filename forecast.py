@@ -1,6 +1,8 @@
-"""Read only the bundled, dated public edition."""
+"""Build all match and player views from one selected projection."""
 
 import argparse
+import history
+from catalog import route as route_info, routes
 import json
 from pathlib import Path
 
@@ -8,11 +10,102 @@ SNAPSHOT = Path(__file__).resolve().parent / "data" / "forecasts.json"
 DATA = json.loads(SNAPSHOT.read_text(encoding="utf-8"))
 
 
-def lookup(metric="match_score", option=1, player=""):
-    f = DATA["fixture"]
+def view(edition="latest"):
+    if edition == "legacy":
+        return DATA
+    doc = history.load(edition)
+    scores = {}
+    players = {k: {} for k in history.METRICS if k != "match_score"}
+    featured = set()
+    participants = set()
+    for r in doc["rows"]:
+        k = r["metric"]
+        key = (r["date"], r["opponent"])
+        if k == "match_score":
+            entry = scores.setdefault(
+                key, dict(date=key[0], opponent=key[1], home=r["home"], score={})
+            )
+            if r["kind"] == "preview":
+                featured.add(key)
+            history.check(
+                entry["home"] == r["home"] and r["option"] not in entry["score"]
+            )
+            entry["score"][r["option"]] = r["prediction"]
+        elif k in players and r["kind"] == "preview":
+            participants.add(key)
+            players[k].setdefault(r["option"], []).append(
+                dict(name=r["player"], prediction=r["prediction"])
+            )
+    history.check(len(featured) == 1 and participants == featured)
+    for entry in scores.values():
+        picks = entry["score"]
+        history.check(
+            sorted(picks) == list(range(1, len(picks) + 1)) and 1 <= len(picks) <= 2
+        )
+        entry["score"] = [picks[n] for n in sorted(picks)]
+    history.check(
+        all(
+            sorted(g) == list(range(1, history.METRICS[k]["options"] + 1))
+            for k, g in players.items()
+        )
+    )
+    return dict(
+        published_at=doc["published_at"],
+        source=doc["source"],
+        source_sha256=doc["source_sha256"],
+        fixture=scores[next(iter(featured))],
+        score_archive=[scores[key] for key in sorted(scores, reverse=True)],
+        players={
+            k: dict(
+                unit=history.UNITS[k],
+                routes=[dict(option=i, values=g[i]) for i in sorted(g)],
+            )
+            for k, g in players.items()
+        },
+    )
+
+
+def provenance(data):
+    return {
+        k: data[k]
+        for k in ("source", "published_at", "source_sha256", "source_blob")
+        if k in data
+    }
+
+
+def edition_info(edition="latest"):
+    data = view(edition)
+    f = data["fixture"]
+    available = {
+        "match_score": list(range(1, len(f["score"]) + 1)),
+        **{k: [r["option"] for r in g["routes"]] for k, g in data["players"].items()},
+    }
+    return dict(
+        **provenance(data),
+        fixture=f,
+        options={k: len(v) for k, v in available.items()},
+        routes={
+            k: [dict(r, available=r["option"] in ids) for r in routes(k)]
+            for k, ids in available.items()
+        },
+    )
+
+
+def list_scores(edition="latest"):
+    data = view(edition)
+    return dict(
+        **provenance(data),
+        team_order="Liverpool first",
+        forecasts=data["score_archive"],
+    )
+
+
+def lookup(metric="match_score", option=1, player="", edition="latest"):
+    data = view(edition)
+    f = data["fixture"]
     output = dict(
-        published_at=DATA["published_at"],
-        source=DATA["source"],
+        **provenance(data),
+        route=route_info(metric, option),
         metric=metric,
         opponent=f["opponent"],
         date=f["date"],
@@ -30,9 +123,9 @@ def lookup(metric="match_score", option=1, player=""):
             values=f["score"][option - 1],
         )
     else:
-        if metric not in DATA["players"]:
+        if metric not in data["players"]:
             raise ValueError("Unknown metric")
-        group = DATA["players"][metric]
+        group = data["players"][metric]
         route = next((r for r in group["routes"] if r["option"] == option), None)
         if not route:
             raise ValueError("Forecast option unavailable")
@@ -53,6 +146,7 @@ if __name__ == "__main__":
         default="match_score",
         choices=["match_score", *DATA["players"]],
     )
+    cli.add_argument("--edition", default="latest")
     cli.add_argument("--player", default="")
     cli.add_argument("--option", type=int, default=1)
     try:

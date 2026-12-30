@@ -1,4 +1,4 @@
-# REDS Football Forecasts and Analysis 1.0.0
+# REDS Football Forecasts and Analysis 1.1.0
 
 The [REDS Noncommercial Research License](LICENSE.md) takes effect upon the first official publication of this version by the rights holder. It does not permit commercial use. Earlier private copies confer no advance permission.
 

@@ -4,18 +4,29 @@ from statistics import mean
 import json
 from pathlib import Path
 import history
+from catalog import STYLE_ID, STYLES
 
 
 def avg(values):
     return round(mean(values), 5) if values else None
 
 
+def direction(pair):
+    return (pair[0] > pair[1]) - (pair[0] < pair[1])
+
+
+def scores(pairs):
+    return dict(
+        n=len(pairs),
+        exact=sum(x == y for x, y in pairs),
+        direction=sum(direction(x) == direction(y) for x, y in pairs),
+        goals_mae=avg([abs(a - b) for x, y in pairs for a, b in zip(x, y)]),
+    )
+
+
 def evaluate(raw):
     d = history.project(raw)
     doc = json.loads(raw)
-
-    def direction(pair):
-        return (pair[0] > pair[1]) - (pair[0] < pair[1])
 
     completed = [
         f
@@ -23,14 +34,6 @@ def evaluate(raw):
         if f.get("actual") and f["kind"] == "played"
     ]
     pairs = [(f["score"][0], f["actual"]) for f in completed if f.get("score")]
-
-    def scores(pairs):
-        return dict(
-            n=len(pairs),
-            exact=sum(x == y for x, y in pairs),
-            direction=sum(direction(x) == direction(y) for x, y in pairs),
-            goals_mae=avg([abs(a - b) for x, y in pairs for a, b in zip(x, y)]),
-        )
 
     report = dict(
         source_sha256=d["source_sha256"],
@@ -71,11 +74,44 @@ def evaluate(raw):
 def local_metrics(rows):
     """User-owned holdout pairs. Values for binary tasks are probabilities in [0,1]."""
     result = {}
+    if not isinstance(rows, dict) or not rows:
+        raise ValueError("Provide one or more target arrays")
     for task, pairs in rows.items():
-        if not pairs or task not in set(history.UNITS).union(
+        if (
+            not isinstance(pairs, list)
+            or not pairs
+            or any(
+                not isinstance(pair, (list, tuple)) or len(pair) != 2 for pair in pairs
+            )
+        ):
+            raise ValueError("Expected nonempty prediction and outcome pairs")
+        if task == "match_score":
+            if any(
+                not isinstance(x, list)
+                or len(x) != 2
+                or any(type(n) != int or not 0 <= n <= 50 for n in x)
+                for pair in pairs
+                for x in pair
+            ):
+                raise ValueError("Expected two nonnegative integer goals per side pair")
+            result[task] = scores(pairs)
+            continue
+        if task == "style":
+            ids = {r[0] for r in STYLES}
+
+            def label(v):
+                if not isinstance(v, str) or STYLE_ID.get(v, v) not in ids:
+                    raise ValueError("Unknown style class")
+                return STYLE_ID.get(v, v)
+
+            result[task] = dict(
+                n=len(pairs), correct=sum(label(p) == label(y) for p, y in pairs)
+            )
+            continue
+        if task not in set(history.UNITS).union(
             ["player", "collective", "minutes_forest"]
-        ) - {"match_score", "style"}:
-            raise ValueError("Unsupported task or empty sample")
+        ):
+            raise ValueError("Unsupported task")
         binary = task in (
             "scores",
             "assist",
